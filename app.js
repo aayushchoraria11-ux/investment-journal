@@ -248,7 +248,7 @@ function renderHome(root) {
 
     <section class="disclaimer-bar">
       <span><strong>Scope:</strong> Executed FY26 trades &amp; IPOs backed by RHP and exchange filings. <strong>CMPs auto-updated EOD daily at 4:30 PM IST (Mon-Fri).</strong></span>
-      <span>Personal educational record. Not investment advice.</span>
+      <span><strong>Note:</strong> Best viewed on desktop for full tables &amp; 1-page tear-sheets. Personal educational record, not investment advice.</span>
     </section>
   `;
   bindInlineProfileEdits();
@@ -295,6 +295,7 @@ function renderTrades(root) {
         <span class="muted" style="font-size:12px;">CMPs updated EOD daily at 4:30 PM IST (Mon-Fri)${state.marketUpdatedAt ? ' · Last: ' + esc(state.marketUpdatedAt) : ''} · Returns in %</span>
       </div>
 
+      <div class="mobile-scroll-hint">Swipe table horizontally to view all columns →</div>
       <div class="table-wrap">
         <table class="data-table">
           <thead>
@@ -346,7 +347,6 @@ function renderTradeRow(t) {
     <tr data-slug="${esc(t.slug)}">
       <td>
         <strong ${ce} data-tfield="symbol">${esc(t.symbol)}</strong>
-        ${isSheetReady ? '<span class="pill pill-success" style="margin-left:6px;">Ready</span>' : ''}
       </td>
       <td class="muted" ${ce} data-tfield="sector">${esc(t.sector)}</td>
       <td><span class="pill" ${ce} data-tfield="status">${esc(t.status)}</span></td>
@@ -461,6 +461,7 @@ function renderIpos(root) {
         <h2 class="panel-title"><span class="dot-green"></span> IPOs Applied &amp; Allotted (${allotted.length})</h2>
         <span class="muted" style="font-size:12px;">CMPs &amp; 52-wk ranges updated EOD daily at 4:30 PM IST (Mon-Fri)${state.marketUpdatedAt ? ' · Last: ' + esc(state.marketUpdatedAt) : ''}</span>
       </div>
+      <div class="mobile-scroll-hint">Swipe table horizontally to view all columns →</div>
       <div class="table-wrap">
         <table class="data-table">
           <thead>
@@ -539,7 +540,6 @@ function renderIpoRow(ipo) {
     <tr data-slug="${esc(ipo.slug)}">
       <td>
         <strong ${ce} data-ifield="company">${esc(ipo.company)}</strong>
-        ${ipo.sheetReady ? '<span class="pill pill-success" style="margin-left:6px;">Ready</span>' : ''}
       </td>
       <td class="tabular muted" ${ce} data-ifield="range52w">${esc(ipo.range52w || '-')}</td>
       <td class="num tabular" ${ce} data-ifield="ipoPrice">${formatNum(ipo.ipoPrice, '₹')}</td>
