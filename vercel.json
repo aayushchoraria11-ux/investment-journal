@@ -1,0 +1,13 @@
+{
+  "rewrites": [
+    { "source": "/((?!data/|styles\\.css|app\\.js|favicon\\.ico).*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/data/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, must-revalidate" }
+      ]
+    }
+  ]
+}
