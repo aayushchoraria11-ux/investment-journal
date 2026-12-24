@@ -1,12 +1,12 @@
 {
     "profile":  {
-                    "initials":  "IJ",
-                    "siteTitle":  "Investment \u0026 IPO Journal",
-                    "subtitle":  "Indian Equity Markets",
-                    "eyebrow":  "INDIAN EQUITY MARKETS · PERSONAL JOURNAL",
+                    "initials":  "AC",
+                    "siteTitle":  "Aayush Choraria",
+                    "subtitle":  "Investment \u0026 IPO Journal",
+                    "eyebrow":  "AAYUSH CHORARIA · INDIAN EQUITY MARKETS",
                     "credential":  "CFA Level II Candidate",
                     "headline":  "Investment \u0026 IPO Journal",
-                    "bio":  "Personal record of FY26 equity trades, IPO applications and short market notes. Built to keep actual execution and concise company analysis in one place."
+                    "bio":  "Personal record of FY26 equity trades, IPO applications and short market notes by Aayush Choraria. Built to keep actual execution and concise company analysis in one place."
                 },
     "trades":  [
                    {
@@ -309,6 +309,18 @@
                                          "html":  "\u003cp\u003eTrim or exit if: (1) SEBI imposes direct retail curbs on bullion or energy options, (2) average daily options turnover declines sequentially for two quarters as commodity volatility cools, or (3) P/E expands well past 70x while earnings growth normalizes.\u003c/p\u003e"
                                      }
                                  ]
+                   },
+                   {
+                       "slug":  "acutaas-tranche-1",
+                       "symbol":  "ACUTAAS",
+                       "companyName":  "Acutaas Chemicals",
+                       "sector":  "Healthcare",
+                       "status":  "Exited",
+                       "entryPrice":  3200,
+                       "currentOrExitPrice":  3800,
+                       "returnPct":  18.75,
+                       "linkedTradeSlug":  "acutaas",
+                       "sheetReady":  false
                    },
                    {
                        "slug":  "krishana",
@@ -6980,5 +6992,6 @@
                       "title":  "Three Checks Before Applying to an IPO",
                       "body":  "1) Objects of the issue: how much fresh capital goes into debt reduction or capacity vs pure promoter OFS.\n2) Three-year margin stability: avoid companies that only show a sudden margin jump right before filing the RHP.\n3) Peer comparison on RoE and growth rather than looking at headline P/E in isolation."
                   }
-              ]
+              ],
+    "marketUpdatedAt":  "24 Dec 2026 (4:30 PM IST)"
 }
