@@ -1,0 +1,26 @@
+name: Daily EOD Prices & 52-Week Range Refresh
+
+on:
+  schedule:
+    # Mon-Fri at 11:00 UTC (4:30 PM IST, after NSE/BSE 3:30 PM close)
+    - cron: '0 11 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-market-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install yfinance
+      - run: python scripts/update_52wk.py
+      - name: Commit updated closing prices if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git diff --quiet data/site-data.json || (git add data/site-data.json && git commit -m "Daily EOD closing price & 52-wk refresh" && git push)
