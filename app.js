@@ -1,4 +1,4 @@
-const STORAGE_KEY = 'ij_site_data_v3';
+const STORAGE_KEY = 'ij_site_data_v4';
 const GH_CONFIG_KEY = 'ij_github_cfg_v1';
 const THEME_KEY = 'ij_theme_v1';
 
@@ -26,6 +26,7 @@ async function init() {
 async function loadData() {
   localStorage.removeItem('ij_site_data_v1');
   localStorage.removeItem('ij_site_data_v2');
+  localStorage.removeItem('ij_site_data_v3');
   const res = await fetch(`./data/site-data.json?t=${Date.now()}`, { cache: 'no-store' });
   originalData = await res.json();
   const saved = localStorage.getItem(STORAGE_KEY);
@@ -206,9 +207,8 @@ function renderHome(root) {
           </div>
           <h2>FY26 Equity Trades</h2>
           <p>Selected FY26 open and exited positions with returns, peer benchmarks and 1-page trade cheat sheets.</p>
-          <div class="mini-stats">
+          <div class="mini-stats" style="grid-template-columns:1fr;">
             <div class="mini-stat"><small>Positions</small><strong class="tabular">${tradesCount} (${openCount} Open)</strong></div>
-            <div class="mini-stat"><small>Format</small><strong>1-Pg Sheets</strong></div>
           </div>
         </div>
         <div class="portal-cta"><span>Open FY26 Trades</span><span>→</span></div>
@@ -238,9 +238,8 @@ function renderHome(root) {
           </div>
           <h2>Notes &amp; Learnings</h2>
           <p>Short takeaways from RHP readings, peer studies, sector comparisons and trade post-mortems.</p>
-          <div class="mini-stats">
+          <div class="mini-stats" style="grid-template-columns:1fr;">
             <div class="mini-stat"><small>Entries</small><strong class="tabular">${notesCount} Notes</strong></div>
-            <div class="mini-stat"><small>Style</small><strong>Concise</strong></div>
           </div>
         </div>
         <div class="portal-cta"><span>Read Notes &amp; Learnings</span><span>→</span></div>
@@ -248,7 +247,7 @@ function renderHome(root) {
     </section>
 
     <section class="disclaimer-bar">
-      <span><strong>Scope:</strong> Covers executed FY26 trades and IPO applications only. Backed by company RHPs and exchange filings.</span>
+      <span><strong>Scope:</strong> Executed FY26 trades &amp; IPOs backed by RHP and exchange filings. <strong>CMPs auto-updated EOD daily at 4:30 PM IST (Mon-Fri).</strong></span>
       <span>Personal educational record. Not investment advice.</span>
     </section>
   `;
@@ -293,7 +292,7 @@ function renderTrades(root) {
           <button class="btn btn-sm ${tradeFilter === 'OPEN' ? 'btn-primary' : ''}" data-tf="OPEN">Open</button>
           <button class="btn btn-sm ${tradeFilter === 'EXITED' ? 'btn-primary' : ''}" data-tf="EXITED">Exited</button>
         </div>
-        <span class="muted" style="font-size:12px;">Returns shown in % (portfolio rupee size kept private)</span>
+        <span class="muted" style="font-size:12px;">CMPs updated EOD daily at 4:30 PM IST (Mon-Fri)${state.marketUpdatedAt ? ' · Last: ' + esc(state.marketUpdatedAt) : ''} · Returns in %</span>
       </div>
 
       <div class="table-wrap">
@@ -336,15 +335,18 @@ function renderTrades(root) {
 
 function renderTradeRow(t) {
   const retClass = t.returnPct > 0 ? 'pos' : t.returnPct < 0 ? 'neg' : 'muted';
-  const targetRoute = t.linkedIpoSlug ? `#/ipo/${t.linkedIpoSlug}` : `#/trade/${t.slug}`;
-  const sheetLabel = t.sheetReady ? 'Open Sheet →' : (t.linkedIpoSlug ? 'Open IPO →' : 'Template →');
+  const targetRoute = t.linkedIpoSlug
+    ? `#/ipo/${t.linkedIpoSlug}`
+    : (t.linkedTradeSlug ? `#/trade/${t.linkedTradeSlug}` : `#/trade/${t.slug}`);
+  const isSheetReady = t.sheetReady || Boolean(t.linkedTradeSlug);
+  const sheetLabel = isSheetReady ? 'Open Sheet →' : (t.linkedIpoSlug ? 'Open IPO →' : 'Template →');
   const ce = isEditMode ? 'contenteditable="true"' : '';
 
   return `
     <tr data-slug="${esc(t.slug)}">
       <td>
         <strong ${ce} data-tfield="symbol">${esc(t.symbol)}</strong>
-        ${t.sheetReady ? '<span class="pill pill-success" style="margin-left:6px;">Ready</span>' : ''}
+        ${isSheetReady ? '<span class="pill pill-success" style="margin-left:6px;">Ready</span>' : ''}
       </td>
       <td class="muted" ${ce} data-tfield="sector">${esc(t.sector)}</td>
       <td><span class="pill" ${ce} data-tfield="status">${esc(t.status)}</span></td>
@@ -457,6 +459,7 @@ function renderIpos(root) {
     <div class="panel">
       <div class="panel-bar">
         <h2 class="panel-title"><span class="dot-green"></span> IPOs Applied &amp; Allotted (${allotted.length})</h2>
+        <span class="muted" style="font-size:12px;">CMPs &amp; 52-wk ranges updated EOD daily at 4:30 PM IST (Mon-Fri)${state.marketUpdatedAt ? ' · Last: ' + esc(state.marketUpdatedAt) : ''}</span>
       </div>
       <div class="table-wrap">
         <table class="data-table">
