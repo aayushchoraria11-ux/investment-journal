@@ -1,4 +1,4 @@
-const STORAGE_KEY = 'ij_site_data_v4';
+const STORAGE_KEY = 'ij_site_data_v5';
 const GH_CONFIG_KEY = 'ij_github_cfg_v1';
 const THEME_KEY = 'ij_theme_v1';
 
@@ -27,6 +27,7 @@ async function loadData() {
   localStorage.removeItem('ij_site_data_v1');
   localStorage.removeItem('ij_site_data_v2');
   localStorage.removeItem('ij_site_data_v3');
+  localStorage.removeItem('ij_site_data_v4');
   const res = await fetch(`./data/site-data.json?t=${Date.now()}`, { cache: 'no-store' });
   originalData = await res.json();
   const saved = localStorage.getItem(STORAGE_KEY);
@@ -82,6 +83,7 @@ function parseRoute() {
   }
   const parts = raw.replace(/^\/+|\/+$/g, '').split('/').filter(Boolean);
   if (parts.length === 0) return { page: 'home', slug: null };
+  if (parts[0] === 'strategy') return { page: 'strategy', slug: null };
   if (parts[0] === 'trades') return { page: 'trades', slug: null };
   if (parts[0] === 'trade' && parts[1]) return { page: 'trade', slug: parts[1] };
   if (parts[0] === 'ipos') return { page: 'ipos', slug: null };
@@ -105,6 +107,7 @@ function handleRoute() {
 function updateNavActive() {
   const map = {
     home: 'home',
+    strategy: 'strategy',
     trades: 'trades',
     trade: 'trades',
     ipos: 'ipos',
@@ -133,6 +136,7 @@ function updateEditRibbonControls() {
 function renderCurrentView() {
   const root = document.getElementById('app');
   if (currentRoute.page === 'home') renderHome(root);
+  else if (currentRoute.page === 'strategy') renderStrategy(root);
   else if (currentRoute.page === 'trades') renderTrades(root);
   else if (currentRoute.page === 'trade') renderTradeSheet(root, currentRoute.slug);
   else if (currentRoute.page === 'ipos') renderIpos(root);
@@ -176,14 +180,31 @@ function copyShareLink(hashPath) {
   }
 }
 
+// === HELPER: UNIQUE STOCK COUNT (TREATS MULTIPLE TRANCHES AS ONE STOCK) ===
+function countUniqueStocks(trades) {
+  const set = new Set((trades || []).map(t => String(t.symbol || t.slug || '').toUpperCase().trim()).filter(Boolean));
+  return set.size;
+}
+
+function renderAllocBar(segments) {
+  const bar = segments.map(s => `<span class="alloc-seg" style="width:${s.pct}%;background:${s.color};" title="${esc(s.label)}: ${s.pct}%"></span>`).join('');
+  const legend = segments.map(s => `<span class="alloc-item"><span class="alloc-dot" style="background:${s.color};"></span>${esc(s.label)} <strong class="tabular">${s.display || (s.pct + '%')}</strong></span>`).join('');
+  return `<div class="alloc-bar">${bar}</div><div class="alloc-legend">${legend}</div>`;
+}
+
 // === VIEW 0: HOME ===
 function renderHome(root) {
   const p = state.profile;
-  const tradesCount = state.trades.length;
+  const uniqueStocks = countUniqueStocks(state.trades);
   const openCount = state.trades.filter(t => t.status === 'Open').length;
   const iposCount = state.ipos.length;
   const allottedCount = state.ipos.filter(i => i.allotted).length;
   const notesCount = state.notes.length;
+
+  const broadAlloc = renderAllocBar([
+    { label: 'Equity Investments', pct: 53.4, color: 'var(--chart-1)' },
+    { label: 'Active IPO Holdings', pct: 46.6, color: 'var(--chart-2)' }
+  ]);
 
   root.innerHTML = `
     <section class="hero-card">
@@ -194,8 +215,38 @@ function renderHome(root) {
         </span>
         <span class="muted" style="font-size:12px;" ${editAttr('profile', 'credential')}>${esc(p.credential)}</span>
       </div>
-      <h1 class="hero-title" ${editAttr('profile', 'headline')}>${esc(p.headline)}</h1>
-      <p class="hero-bio" ${editAttr('profile', 'bio')}>${esc(p.bio)}</p>
+      <h1 class="hero-title">Investment Approach</h1>
+      <p class="hero-bio">Catalyst driven GARP across Indian equities and IPOs, guided by peer comparison analysis, RHP assisted IPO screening, and active exit discipline.</p>
+      <div style="margin-top:12px;">
+        <a href="#/strategy" class="btn btn-sm btn-primary">Click here for full strategy &amp; evaluation metrics →</a>
+      </div>
+
+      <div class="hero-metrics-split">
+        <div class="hero-alloc-box">
+          <div class="mini-section-label">Broad Active Portfolio Allocation (Market Value)</div>
+          ${broadAlloc}
+          <div class="muted" style="font-size:11.5px;margin-top:6px;">Active open holdings today. Recycled exit cash is not double counted.</div>
+        </div>
+        <div class="hero-eval-box">
+          <div class="mini-section-label">Overall Evaluation Metrics (Unannualized*)</div>
+          <div class="eval-grid-3">
+            <div class="eval-kpi">
+              <small>Active Book Return*</small>
+              <strong class="tabular pos">+16.43%</strong>
+            </div>
+            <div class="eval-kpi">
+              <small>Overall Hit Rate</small>
+              <strong class="tabular">78.3%</strong>
+              <span>18 / 23 unique</span>
+            </div>
+            <div class="eval-kpi">
+              <small>Profits Realized</small>
+              <strong class="tabular">51.2%</strong>
+              <span>Booked in cash</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="portal-grid">
@@ -203,15 +254,17 @@ function renderHome(root) {
         <div>
           <div class="portal-head">
             <span>01 · EQUITIES</span>
-            <span class="pill">FY26 Only</span>
+            <span class="pill">Since Sep 2026</span>
           </div>
-          <h2>FY26 Equity Trades</h2>
-          <p>Selected FY26 open and exited positions with returns, peer benchmarks and 1-page trade cheat sheets.</p>
-          <div class="mini-stats" style="grid-template-columns:1fr;">
-            <div class="mini-stat"><small>Positions</small><strong class="tabular">${tradesCount} (${openCount} Open)</strong></div>
+          <h2>Equity Investments</h2>
+          <p>Selected FY26 open and exited positions with peer comparisons and concise company research sheets.</p>
+          <div class="mini-stats">
+            <div class="mini-stat"><small>Active Return*</small><strong class="tabular pos">+11.93%</strong></div>
+            <div class="mini-stat"><small>Payoff Ratio</small><strong class="tabular">5.88x</strong></div>
           </div>
+          <div class="muted" style="font-size:12px;margin-top:8px;">${uniqueStocks} unique stocks (${openCount} open)</div>
         </div>
-        <div class="portal-cta"><span>Open FY26 Trades</span><span>→</span></div>
+        <div class="portal-cta"><span>Open Equity Investments</span><span>→</span></div>
       </a>
 
       <a href="#/ipos" class="portal-card">
@@ -221,11 +274,12 @@ function renderHome(root) {
             <span class="pill">2 Tables</span>
           </div>
           <h2>IPO Applications &amp; Research</h2>
-          <p>Separate Allotted and Not Allotted tables linked to standalone 1-page IPO tear-sheets backed by RHP filings.</p>
+          <p>Separate Allotted and Not Allotted tables linked to standalone IPO research sheets backed by RHP checks.</p>
           <div class="mini-stats">
-            <div class="mini-stat"><small>Applied</small><strong class="tabular">${iposCount} IPOs</strong></div>
-            <div class="mini-stat"><small>Allotted</small><strong class="tabular">${allottedCount}</strong></div>
+            <div class="mini-stat"><small>Hit Rate</small><strong class="tabular pos">91.7%</strong></div>
+            <div class="mini-stat"><small>Median Return*</small><strong class="tabular pos">+27.96%</strong></div>
           </div>
+          <div class="muted" style="font-size:12px;margin-top:8px;">${iposCount} IPOs applied · ${allottedCount} allotted</div>
         </div>
         <div class="portal-cta"><span>Open IPO Tracker</span><span>→</span></div>
       </a>
@@ -237,7 +291,7 @@ function renderHome(root) {
             <span class="pill">Notes</span>
           </div>
           <h2>Notes &amp; Learnings</h2>
-          <p>Short takeaways from RHP readings, peer studies, sector comparisons and trade post-mortems.</p>
+          <p>Short takeaways from RHP readings, peer studies, sector comparisons and trade post mortems.</p>
           <div class="mini-stats" style="grid-template-columns:1fr;">
             <div class="mini-stat"><small>Entries</small><strong class="tabular">${notesCount} Notes</strong></div>
           </div>
@@ -247,11 +301,162 @@ function renderHome(root) {
     </section>
 
     <section class="disclaimer-bar">
-      <span><strong>Scope:</strong> Executed FY26 trades &amp; IPOs backed by RHP and exchange filings. <strong>CMPs auto-updated EOD daily at 4:30 PM IST (Mon-Fri).</strong></span>
-      <span><strong>Note:</strong> Best viewed on desktop for full tables &amp; 1-page tear-sheets. Personal educational record, not investment advice.</span>
+      <span><strong>*Returns Note:</strong> All returns shown are unannualized (holding period under 1 year, per GIPS standards). <strong>CMPs auto updated EOD daily at 4:30 PM IST (Mon to Fri).</strong></span>
+      <span><strong>Note:</strong> Best viewed on desktop for full tables and tear sheets. Personal educational record, not investment advice.</span>
     </section>
   `;
   bindInlineProfileEdits();
+}
+
+// === VIEW 0B: DEDICATED STRATEGY & EVALUATION METRICS PAGE ===
+function renderStrategy(root) {
+  const broadAlloc = renderAllocBar([
+    { label: 'Equity Investments', pct: 53.4, color: 'var(--chart-1)' },
+    { label: 'Active IPO Holdings', pct: 46.6, color: 'var(--chart-2)' }
+  ]);
+  const eqAlloc = renderAllocBar([
+    { label: 'GARP & Catalyst', pct: 73.1, color: 'var(--chart-1)' },
+    { label: 'Defensive Anchors', pct: 16.6, color: 'var(--chart-2)' },
+    { label: 'Post IPO Secondary', pct: 10.3, color: '#94a3b8' }
+  ]);
+  const ipoAlloc = renderAllocBar([
+    { label: 'Fully Exited (7)', pct: 58.3, color: 'var(--success)', display: '7 IPOs' },
+    { label: 'Partial Exit (3)', pct: 25.0, color: '#d97706', display: '3 IPOs' },
+    { label: 'Holding (2)', pct: 16.7, color: 'var(--chart-1)', display: '2 IPOs' }
+  ]);
+
+  root.innerHTML = `
+    <div class="page-head">
+      <div>
+        <div class="breadcrumb"><a href="#/">Home</a> / Investment Strategy</div>
+        <h1 class="page-title">Investment Strategy &amp; Evaluation Metrics</h1>
+        <p class="page-sub">Catalyst driven GARP across Indian equities and IPOs, guided by peer comparison analysis, RHP assisted IPO screening, and active exit discipline.</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a href="#/trades" class="btn btn-sm">Open Equity Book →</a>
+        <a href="#/ipos" class="btn btn-sm">Open IPO Book →</a>
+      </div>
+    </div>
+
+    <div class="panel" style="padding:20px;">
+      <div class="hero-metrics-split" style="margin-top:0;padding-top:0;border-top:none;">
+        <div class="hero-alloc-box">
+          <div class="mini-section-label">Broad Active Portfolio Allocation (Market Value Today)</div>
+          ${broadAlloc}
+          <div class="muted" style="font-size:12px;margin-top:8px;">Measured on active open holdings (11 equity stocks and 5 active IPO holdings). Recycled cash from completed exits is not double counted.</div>
+        </div>
+        <div class="hero-eval-box">
+          <div class="mini-section-label">Overall Portfolio Evaluation (Unannualized*)</div>
+          <div class="eval-grid-3">
+            <div class="eval-kpi">
+              <small>Active Book Return*</small>
+              <strong class="tabular pos">+16.43%</strong>
+              <span>Open Equities + IPOs</span>
+            </div>
+            <div class="eval-kpi">
+              <small>Overall Hit Rate</small>
+              <strong class="tabular">78.3%</strong>
+              <span>18 / 23 unique stocks</span>
+            </div>
+            <div class="eval-kpi">
+              <small>Profits Realized</small>
+              <strong class="tabular">51.2%</strong>
+              <span>Booked in cash</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="strategy-grid">
+      <div class="panel strategy-card">
+        <div class="portal-head">
+          <span>01 · EQUITY INVESTMENTS</span>
+          <span class="pill">Active since Sep 2026</span>
+        </div>
+        <h2>Equity Strategy: Catalyst Driven GARP &amp; Peer Comparison</h2>
+        <ul class="strategy-list">
+          <li><strong>Earnings &amp; Margin Inflections:</strong> Focus on businesses where operating leverage, capacity ramps, or clear business catalysts are already visible in quarterly results.</li>
+          <li><strong>Peer Comparison Discipline:</strong> Compare P/E, margins, RoE, and growth directly against listed industry peers to judge whether a stock is reasonably priced for its fundamentals, rather than relying on assumption heavy forecasts.</li>
+          <li><strong>Defensive Anchors &amp; Exit Discipline:</strong> Pair higher beta growth ideas with steady compounders (HDFC Bank, LT Foods), book profits actively when rerating runs ahead of numbers, and track pre set exit triggers.</li>
+        </ul>
+
+        <div class="strategy-subbox">
+          <div class="mini-section-label">Active Equity Category Allocation (Cost Basis)</div>
+          ${eqAlloc}
+          <div class="muted" style="font-size:11.5px;margin-top:6px;">Sectors: Financials 35.8% · Fertilizers 17.2% · Healthcare 16.2% · Auto Tech 13.8% · Engg 10.3% · FMCG 6.7%</div>
+        </div>
+
+        <div class="eval-grid-2" style="margin-top:12px;">
+          <div class="eval-kpi">
+            <small>Active Open Return*</small>
+            <strong class="tabular pos">+11.93%</strong>
+            <span>vs Nifty 500 +7.20% (Sep to Dec)</span>
+          </div>
+          <div class="eval-kpi">
+            <small>Hit Rate (Unique Stocks)</small>
+            <strong class="tabular">71.4%</strong>
+            <span>10 / 14 unique stocks profitable</span>
+          </div>
+          <div class="eval-kpi">
+            <small>Payoff Ratio</small>
+            <strong class="tabular">5.88x</strong>
+            <span>Avg win +17.07% vs avg loss -2.90%</span>
+          </div>
+          <div class="eval-kpi">
+            <small>Active Profit Factor</small>
+            <strong class="tabular">12.40x</strong>
+            <span>Gross gain per ₹1 unrealized loss</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel strategy-card">
+        <div class="portal-head">
+          <span>02 · PRIMARY MARKET</span>
+          <span class="pill">53 Applied · 12 Allotted</span>
+        </div>
+        <h2>IPO Strategy: IPO Analysis &amp; RHP Assisted Screening</h2>
+        <ul class="strategy-list">
+          <li><strong>Fundamental &amp; Peer Screening:</strong> Evaluate mainboard IPOs through structured IPO analysis and RHP assisted checks on financials, issue objects, key risk factors, and listed peer multiples before applying.</li>
+          <li><strong>Active Post Listing Execution:</strong> Manage allotments deliberately through full exits on sharp listing or rerating moves, partial exits to lock gains while keeping upside, and selective holds.</li>
+        </ul>
+
+        <div class="strategy-subbox">
+          <div class="mini-section-label">Allotted IPO Breakdown by Execution Status (12 Allotted)</div>
+          ${ipoAlloc}
+          <div class="muted" style="font-size:11.5px;margin-top:6px;">Active holdings today: Jio Platforms (1 sNII lot), Karamtara (1 lot), SS Retail, SBI Funds, InCred (partial).</div>
+        </div>
+
+        <div class="eval-grid-2" style="margin-top:12px;">
+          <div class="eval-kpi">
+            <small>Active Open IPO Return*</small>
+            <strong class="tabular pos">+22.05%</strong>
+            <span>5 currently held IPO positions</span>
+          </div>
+          <div class="eval-kpi">
+            <small>Median Return (All 12)*</small>
+            <strong class="tabular pos">+27.96%</strong>
+            <span>Blended across exits &amp; holds</span>
+          </div>
+          <div class="eval-kpi">
+            <small>IPO Hit Rate</small>
+            <strong class="tabular pos">91.7%</strong>
+            <span>11 / 12 allotted profitable</span>
+          </div>
+          <div class="eval-kpi">
+            <small>Profits Realized in Cash</small>
+            <strong class="tabular">62.2%</strong>
+            <span>Payoff Ratio 2.47x</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="disclaimer-bar">
+      <span><strong>*Methodology &amp; GIPS Note:</strong> All returns shown are unannualized because active holding periods are under 1 year (average ~71 days in secondary equities). Allocations reflect active holdings without double counting recycled exit proceeds. Portfolio rupee values are kept private.</span>
+    </section>
+  `;
 }
 
 function editAttr(scope, key) {
@@ -272,27 +477,73 @@ function bindInlineProfileEdits() {
   });
 }
 
-// === VIEW 1: FY26 EQUITY TRADES ===
+// === VIEW 1: EQUITY INVESTMENTS ===
 function renderTrades(root) {
   const rows = state.trades.filter(t => tradeFilter === 'ALL' || t.status.toUpperCase() === tradeFilter);
+  const uniqueCount = countUniqueStocks(state.trades);
+  const openCount = state.trades.filter(t => t.status === 'Open').length;
+  const exitedCount = state.trades.filter(t => t.status === 'Exited').length;
+  const eqAlloc = renderAllocBar([
+    { label: 'GARP & Catalyst', pct: 73.1, color: 'var(--chart-1)' },
+    { label: 'Defensive Anchors', pct: 16.6, color: 'var(--chart-2)' },
+    { label: 'Post IPO Secondary', pct: 10.3, color: '#94a3b8' }
+  ]);
+
   root.innerHTML = `
     <div class="page-head">
       <div>
-        <div class="breadcrumb"><a href="#/">Home</a> / FY26 Equity Trades</div>
-        <h1 class="page-title">FY26 Equity Trades</h1>
-        <p class="page-sub">Click any company to open or directly share its 1-page cheat sheet.</p>
+        <div class="breadcrumb"><a href="#/">Home</a> / Equity Investments</div>
+        <div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;">
+          <h1 class="page-title">Equity Investments</h1>
+          <span class="muted" style="font-size:13px;font-weight:500;">Investments started from Sep 2026</span>
+        </div>
+        <p class="page-sub">Click any company to open or share its research sheet. <a href="#/strategy" style="font-weight:600;">View full strategy →</a></p>
       </div>
       <input type="text" id="trade-search" class="search-input" placeholder="Search stock or sector..." />
+    </div>
+
+    <div class="panel section-metrics-card">
+      <div class="hero-metrics-split" style="margin-top:0;padding-top:0;border-top:none;">
+        <div class="hero-alloc-box">
+          <div class="mini-section-label">Active Category Allocation (11 Open Stocks)</div>
+          ${eqAlloc}
+        </div>
+        <div class="hero-eval-box">
+          <div class="mini-section-label">Equity Evaluation Metrics (Unannualized*)</div>
+          <div class="eval-grid-4">
+            <div class="eval-kpi">
+              <small>Active Return*</small>
+              <strong class="tabular pos">+11.93%</strong>
+              <span>vs Nifty 500 +7.20%</span>
+            </div>
+            <div class="eval-kpi">
+              <small>Hit Rate</small>
+              <strong class="tabular">71.4%</strong>
+              <span>10 / 14 unique</span>
+            </div>
+            <div class="eval-kpi">
+              <small>Payoff Ratio</small>
+              <strong class="tabular">5.88x</strong>
+              <span>Win vs loss size</span>
+            </div>
+            <div class="eval-kpi">
+              <small>Profit Factor</small>
+              <strong class="tabular">12.40x</strong>
+              <span>Active open book</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="panel">
       <div class="panel-bar">
         <div class="filter-group">
-          <button class="btn btn-sm ${tradeFilter === 'ALL' ? 'btn-primary' : ''}" data-tf="ALL">All (${state.trades.length})</button>
-          <button class="btn btn-sm ${tradeFilter === 'OPEN' ? 'btn-primary' : ''}" data-tf="OPEN">Open</button>
-          <button class="btn btn-sm ${tradeFilter === 'EXITED' ? 'btn-primary' : ''}" data-tf="EXITED">Exited</button>
+          <button class="btn btn-sm ${tradeFilter === 'ALL' ? 'btn-primary' : ''}" data-tf="ALL">All (${uniqueCount} Stocks)</button>
+          <button class="btn btn-sm ${tradeFilter === 'OPEN' ? 'btn-primary' : ''}" data-tf="OPEN">Open (${openCount})</button>
+          <button class="btn btn-sm ${tradeFilter === 'EXITED' ? 'btn-primary' : ''}" data-tf="EXITED">Exited (${exitedCount})</button>
         </div>
-        <span class="muted" style="font-size:12px;">CMPs updated EOD daily at 4:30 PM IST (Mon-Fri)${state.marketUpdatedAt ? ' · Last: ' + esc(state.marketUpdatedAt) : ''} · Returns in %</span>
+        <span class="muted" style="font-size:12px;">CMPs updated EOD daily at 4:30 PM IST (Mon to Fri)${state.marketUpdatedAt ? ' · Last: ' + esc(state.marketUpdatedAt) : ''} · Returns unannualized</span>
       </div>
 
       <div class="mobile-scroll-hint">Swipe table horizontally to view all columns →</div>
@@ -404,6 +655,9 @@ function bindTradeTableEvents() {
 // === VIEW 2: IPOs (TWO SEPARATE TABLES, SILENT LOW-GMP + MAX-PROFIT ORDER) ===
 function computeIpoProfit(ipo) {
   if (!ipo.ipoPrice || ipo.ipoPrice <= 0) return ipo.profitPct ?? null;
+  if (ipo.exitStatus === 'Partial Exit' && ipo.profitPct !== null && ipo.profitPct !== undefined) {
+    return Number(ipo.profitPct);
+  }
   if (ipo.exitPrice !== null && ipo.exitPrice !== undefined && ipo.exitPrice !== '') {
     return Number((((Number(ipo.exitPrice) - Number(ipo.ipoPrice)) / Number(ipo.ipoPrice)) * 100).toFixed(2));
   }
@@ -445,21 +699,60 @@ function sortByGmpSilent(list) {
 function renderIpos(root) {
   const allotted = sortByGmpSilent(state.ipos.filter(i => i.allotted));
   const notAllotted = sortByGmpSilent(state.ipos.filter(i => !i.allotted));
+  const ipoAlloc = renderAllocBar([
+    { label: 'Fully Exited (7)', pct: 58.3, color: 'var(--success)', display: '7 IPOs' },
+    { label: 'Partial Exit (3)', pct: 25.0, color: '#d97706', display: '3 IPOs' },
+    { label: 'Holding (2)', pct: 16.7, color: 'var(--chart-1)', display: '2 IPOs' }
+  ]);
 
   root.innerHTML = `
     <div class="page-head">
       <div>
         <div class="breadcrumb"><a href="#/">Home</a> / IPO Applications</div>
         <h1 class="page-title">IPO Applications &amp; Research</h1>
-        <p class="page-sub">Click any company to view or directly share its 1-page tear-sheet.</p>
+        <p class="page-sub">Click any company to view or directly share its research sheet. <a href="#/strategy" style="font-weight:600;">View full strategy →</a></p>
       </div>
       <input type="text" id="ipo-search" class="search-input" placeholder="Search all ${state.ipos.length} IPOs..." />
+    </div>
+
+    <div class="panel section-metrics-card">
+      <div class="hero-metrics-split" style="margin-top:0;padding-top:0;border-top:none;">
+        <div class="hero-alloc-box">
+          <div class="mini-section-label">Allotted IPO Outcome Breakdown (12 Allotted)</div>
+          ${ipoAlloc}
+        </div>
+        <div class="hero-eval-box">
+          <div class="mini-section-label">IPO Evaluation Metrics (Unannualized*)</div>
+          <div class="eval-grid-4">
+            <div class="eval-kpi">
+              <small>Active Open Return*</small>
+              <strong class="tabular pos">+22.05%</strong>
+              <span>5 held IPOs</span>
+            </div>
+            <div class="eval-kpi">
+              <small>Median Return*</small>
+              <strong class="tabular pos">+27.96%</strong>
+              <span>All 12 allotted</span>
+            </div>
+            <div class="eval-kpi">
+              <small>Hit Rate</small>
+              <strong class="tabular pos">91.7%</strong>
+              <span>11 / 12 allotted</span>
+            </div>
+            <div class="eval-kpi">
+              <small>Profits Realized</small>
+              <strong class="tabular">62.2%</strong>
+              <span>Payoff 2.47x</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="panel">
       <div class="panel-bar">
         <h2 class="panel-title"><span class="dot-green"></span> IPOs Applied &amp; Allotted (${allotted.length})</h2>
-        <span class="muted" style="font-size:12px;">CMPs &amp; 52-wk ranges updated EOD daily at 4:30 PM IST (Mon-Fri)${state.marketUpdatedAt ? ' · Last: ' + esc(state.marketUpdatedAt) : ''}</span>
+        <span class="muted" style="font-size:12px;">CMPs &amp; 52 wk ranges updated EOD daily at 4:30 PM IST (Mon to Fri)${state.marketUpdatedAt ? ' · Last: ' + esc(state.marketUpdatedAt) : ''}</span>
       </div>
       <div class="mobile-scroll-hint">Swipe table horizontally to view all columns →</div>
       <div class="table-wrap">
@@ -797,11 +1090,11 @@ function renderTradeSheet(root, slug) {
   const ce = isEditMode ? 'contenteditable="true"' : '';
 
   root.innerHTML = `
-    <div class="sheet-actions no-print">
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-        <a href="#/trades" class="btn btn-sm">← Back to FY26 Trades</a>
-        <span class="muted" style="font-size:12px;">Standalone link: <code class="tabular">#/trade/${esc(trade.slug)}</code></span>
-      </div>
+      <div class="sheet-actions no-print">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <a href="#/trades" class="btn btn-sm">← Back to Equity Investments</a>
+          <span class="muted" style="font-size:12px;">Standalone link: <code class="tabular">#/trade/${esc(trade.slug)}</code></span>
+        </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <button class="btn btn-sm" id="btn-copy-sheet-link">Copy Stock Link</button>
         <button class="btn btn-sm btn-primary" id="btn-print-pdf">Export 1-Page PDF</button>
