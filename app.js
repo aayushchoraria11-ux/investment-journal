@@ -202,8 +202,8 @@ function renderHome(root) {
   const notesCount = state.notes.length;
 
   const broadAlloc = renderAllocBar([
-    { label: 'Equity Investments', pct: 53.4, color: 'var(--chart-1)' },
-    { label: 'Active IPO Holdings', pct: 46.6, color: 'var(--chart-2)' }
+    { label: 'Open Equity Holdings', pct: 53.4, color: 'var(--chart-1)' },
+    { label: 'Open IPO Holdings', pct: 46.6, color: 'var(--chart-2)' }
   ]);
 
   root.innerHTML = `
@@ -223,9 +223,9 @@ function renderHome(root) {
 
       <div class="hero-metrics-split">
         <div class="hero-alloc-box">
-          <div class="mini-section-label">Broad Active Portfolio Allocation (Market Value)</div>
+          <div class="mini-section-label">Current Portfolio Allocation (Market Value)</div>
           ${broadAlloc}
-          <div class="muted" style="font-size:11.5px;margin-top:6px;">Active open holdings today. Recycled exit cash is not double counted.</div>
+          <div class="muted" style="font-size:11.5px;margin-top:6px;">Open holdings today. Recycled exit cash is not double counted.</div>
         </div>
         <div class="hero-eval-box">
           <div class="mini-section-label">Overall Evaluation Metrics (Unannualized*)</div>
@@ -312,8 +312,8 @@ function renderHome(root) {
 // === VIEW 0B: DEDICATED STRATEGY & EVALUATION METRICS PAGE ===
 function renderStrategy(root) {
   const broadAlloc = renderAllocBar([
-    { label: 'Equity Investments', pct: 53.4, color: 'var(--chart-1)' },
-    { label: 'Active IPO Holdings', pct: 46.6, color: 'var(--chart-2)' }
+    { label: 'Open Equity Holdings', pct: 53.4, color: 'var(--chart-1)' },
+    { label: 'Open IPO Holdings', pct: 46.6, color: 'var(--chart-2)' }
   ]);
   const eqAlloc = renderAllocBar([
     { label: 'GARP & Catalyst', pct: 73.1, color: 'var(--chart-1)' },
@@ -342,9 +342,9 @@ function renderStrategy(root) {
     <div class="panel" style="padding:20px;">
       <div class="hero-metrics-split" style="margin-top:0;padding-top:0;border-top:none;">
         <div class="hero-alloc-box">
-          <div class="mini-section-label">Broad Active Portfolio Allocation (Market Value Today)</div>
+          <div class="mini-section-label">Current Portfolio Allocation (Market Value Today)</div>
           ${broadAlloc}
-          <div class="muted" style="font-size:12px;margin-top:8px;">Measured on active open holdings (11 equity stocks and 5 active IPO holdings). Recycled cash from completed exits is not double counted.</div>
+          <div class="muted" style="font-size:12px;margin-top:8px;">Measured on open holdings today (11 equity stocks and 5 open IPO holdings). Recycled cash from completed exits is not double counted.</div>
         </div>
         <div class="hero-eval-box">
           <div class="mini-section-label">Overall Portfolio Evaluation (Unannualized*)</div>
@@ -373,7 +373,7 @@ function renderStrategy(root) {
       <div class="panel strategy-card">
         <div class="portal-head">
           <span>01 · EQUITY INVESTMENTS</span>
-          <span class="pill">Active since Sep 2026</span>
+          <span class="pill">Since Sep 2026</span>
         </div>
         <h2>Equity Strategy: Catalyst Driven GARP &amp; Peer Comparison</h2>
         <ul class="strategy-list">
@@ -383,7 +383,7 @@ function renderStrategy(root) {
         </ul>
 
         <div class="strategy-subbox">
-          <div class="mini-section-label">Active Equity Category Allocation (Cost Basis)</div>
+          <div class="mini-section-label">Open Equity Category Allocation (Cost Basis)</div>
           ${eqAlloc}
           <div class="muted" style="font-size:11.5px;margin-top:6px;">Sectors: Financials 35.8% · Fertilizers 17.2% · Healthcare 16.2% · Auto Tech 13.8% · Engg 10.3% · FMCG 6.7%</div>
         </div>
@@ -405,7 +405,7 @@ function renderStrategy(root) {
             <span>Avg win +17.07% vs avg loss -2.90%</span>
           </div>
           <div class="eval-kpi">
-            <small>Active Profit Factor</small>
+            <small>Open Book Profit Factor</small>
             <strong class="tabular">12.40x</strong>
             <span>Gross gain per ₹1 unrealized loss</span>
           </div>
@@ -426,7 +426,7 @@ function renderStrategy(root) {
         <div class="strategy-subbox">
           <div class="mini-section-label">Allotted IPO Breakdown by Execution Status (12 Allotted)</div>
           ${ipoAlloc}
-          <div class="muted" style="font-size:11.5px;margin-top:6px;">Active holdings today: Jio Platforms (1 sNII lot), Karamtara (1 lot), SS Retail, SBI Funds, InCred (partial).</div>
+          <div class="muted" style="font-size:11.5px;margin-top:6px;">Open IPO holdings today: Jio Platforms (1 sNII lot), Karamtara (1 lot), SS Retail, SBI Funds, InCred (partial).</div>
         </div>
 
         <div class="eval-grid-2" style="margin-top:12px;">
@@ -455,7 +455,7 @@ function renderStrategy(root) {
     </section>
 
     <section class="disclaimer-bar">
-      <span><strong>*Methodology &amp; GIPS Note:</strong> All returns shown are unannualized because active holding periods are under 1 year (average ~71 days in secondary equities). Allocations reflect active holdings without double counting recycled exit proceeds. Portfolio rupee values are kept private.</span>
+      <span><strong>*Methodology &amp; GIPS Note:</strong> All returns shown are unannualized because holding periods are under 1 year (average ~71 days in secondary equities). Allocations reflect current open holdings without double counting recycled exit proceeds. Portfolio rupee values are kept private.</span>
     </section>
   `;
 }
@@ -506,7 +506,7 @@ function renderTrades(root) {
     <div class="panel section-metrics-card">
       <div class="hero-metrics-split" style="margin-top:0;padding-top:0;border-top:none;">
         <div class="hero-alloc-box">
-          <div class="mini-section-label">Active Category Allocation (11 Open Stocks)</div>
+          <div class="mini-section-label">Open Equity Category Allocation (11 Stocks)</div>
           ${eqAlloc}
         </div>
         <div class="hero-eval-box">
@@ -530,7 +530,7 @@ function renderTrades(root) {
             <div class="eval-kpi">
               <small>Profit Factor</small>
               <strong class="tabular">12.40x</strong>
-              <span>Active open book</span>
+              <span>Open equity book</span>
             </div>
           </div>
         </div>
