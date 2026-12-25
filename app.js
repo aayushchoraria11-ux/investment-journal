@@ -231,8 +231,9 @@ function renderHome(root) {
           <div class="mini-section-label">Overall Evaluation Metrics (Unannualized*)</div>
           <div class="eval-grid-3">
             <div class="eval-kpi">
-              <small>Active Book Return*</small>
-              <strong class="tabular pos">+16.43%</strong>
+              <small>Total Return (Unann.)</small>
+              <strong class="tabular pos">+20.50%</strong>
+              <span>Realized + unrealized</span>
             </div>
             <div class="eval-kpi">
               <small>Overall Hit Rate</small>
@@ -259,7 +260,7 @@ function renderHome(root) {
           <h2>Equity Investments</h2>
           <p>Selected FY26 open and exited positions with peer comparisons and concise company research sheets.</p>
           <div class="mini-stats">
-            <div class="mini-stat"><small>Active Return*</small><strong class="tabular pos">+11.93%</strong></div>
+            <div class="mini-stat"><small>Total Return (Unann.)</small><strong class="tabular pos">+12.56%</strong></div>
             <div class="mini-stat"><small>Payoff Ratio</small><strong class="tabular">5.88x</strong></div>
           </div>
           <div class="muted" style="font-size:12px;margin-top:8px;">${uniqueStocks} unique stocks (${openCount} open)</div>
@@ -277,7 +278,7 @@ function renderHome(root) {
           <p>Separate Allotted and Not Allotted tables linked to standalone IPO research sheets backed by RHP checks.</p>
           <div class="mini-stats">
             <div class="mini-stat"><small>Hit Rate</small><strong class="tabular pos">91.7%</strong></div>
-            <div class="mini-stat"><small>Median Return*</small><strong class="tabular pos">+27.96%</strong></div>
+            <div class="mini-stat"><small>Total Return (Unann.)</small><strong class="tabular pos">+25.23%</strong></div>
           </div>
           <div class="muted" style="font-size:12px;margin-top:8px;">${iposCount} IPOs applied · ${allottedCount} allotted</div>
         </div>
@@ -349,9 +350,9 @@ function renderStrategy(root) {
           <div class="mini-section-label">Overall Portfolio Evaluation (Unannualized*)</div>
           <div class="eval-grid-3">
             <div class="eval-kpi">
-              <small>Active Book Return*</small>
-              <strong class="tabular pos">+16.43%</strong>
-              <span>Open Equities + IPOs</span>
+              <small>Total Return (Unann.)</small>
+              <strong class="tabular pos">+20.50%</strong>
+              <span>Realized + unrealized</span>
             </div>
             <div class="eval-kpi">
               <small>Overall Hit Rate</small>
@@ -389,9 +390,9 @@ function renderStrategy(root) {
 
         <div class="eval-grid-2" style="margin-top:12px;">
           <div class="eval-kpi">
-            <small>Active Open Return*</small>
-            <strong class="tabular pos">+11.93%</strong>
-            <span>vs Nifty 500 +7.20% (Sep to Dec)</span>
+            <small>Total Return (Unann.)</small>
+            <strong class="tabular pos">+12.56%</strong>
+            <span>Realized + unrealized (Nifty 500 +7.20%)</span>
           </div>
           <div class="eval-kpi">
             <small>Hit Rate (Unique Stocks)</small>
@@ -430,12 +431,12 @@ function renderStrategy(root) {
 
         <div class="eval-grid-2" style="margin-top:12px;">
           <div class="eval-kpi">
-            <small>Active Open IPO Return*</small>
-            <strong class="tabular pos">+22.05%</strong>
-            <span>5 currently held IPO positions</span>
+            <small>Total Return (Unann.)</small>
+            <strong class="tabular pos">+25.23%</strong>
+            <span>Realized + unrealized · Retail 11: +30.08%</span>
           </div>
           <div class="eval-kpi">
-            <small>Median Return (All 12)*</small>
+            <small>Median Return (Unann.)</small>
             <strong class="tabular pos">+27.96%</strong>
             <span>Blended across exits &amp; holds</span>
           </div>
@@ -512,9 +513,9 @@ function renderTrades(root) {
           <div class="mini-section-label">Equity Evaluation Metrics (Unannualized*)</div>
           <div class="eval-grid-4">
             <div class="eval-kpi">
-              <small>Active Return*</small>
-              <strong class="tabular pos">+11.93%</strong>
-              <span>vs Nifty 500 +7.20%</span>
+              <small>Total Return (Unann.)</small>
+              <strong class="tabular pos">+12.56%</strong>
+              <span>Realized + unrealized</span>
             </div>
             <div class="eval-kpi">
               <small>Hit Rate</small>
@@ -725,12 +726,12 @@ function renderIpos(root) {
           <div class="mini-section-label">IPO Evaluation Metrics (Unannualized*)</div>
           <div class="eval-grid-4">
             <div class="eval-kpi">
-              <small>Active Open Return*</small>
-              <strong class="tabular pos">+22.05%</strong>
-              <span>5 held IPOs</span>
+              <small>Total Return (Unann.)</small>
+              <strong class="tabular pos">+25.23%</strong>
+              <span>Realized + unrealized</span>
             </div>
             <div class="eval-kpi">
-              <small>Median Return*</small>
+              <small>Median Return (Unann.)</small>
               <strong class="tabular pos">+27.96%</strong>
               <span>All 12 allotted</span>
             </div>
