@@ -38,24 +38,38 @@
                                    ],
                        "cards":  [
                                      {
+                                         "id":  "bse-biz",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "01. BUSINESS OVERVIEW",
+                                         "html":  "\u003cp\u003eOperates Asia\u0027s oldest stock exchange with revenue led by SENSEX and BANKEX equity derivatives, cash equities, listing fees, colocation racks and the StAR MF mutual fund distribution platform. Asset light exchange infrastructure converts incremental trading volume directly into high cash margins.\u003c/p\u003e"
+                                     },
+                                     {
+                                         "id":  "bse-ind",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "02. INDUSTRY OUTLOOK (TO FY30)",
+                                         "html":  "\u003cp\u003eIndia\u0027s retail demat penetration, domestic SIP inflows and institutional derivatives hedging are expected to expand steadily through FY30. Following NSE\u0027s September 2026 listing, market infrastructure is now a clearly benchmarked duopoly where growing capital market depth supports both exchanges.\u003c/p\u003e"
+                                     },
+                                     {
                                          "id":  "tr-1",
                                          "span":  1,
                                          "accent":  "accent-green",
-                                         "title":  "01. INVESTMENT THESIS (BY PRICE IMPACT)",
+                                         "title":  "03. INVESTMENT THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eLonger growth runway than listed NSE:\u003c/b\u003e NSE (listed Sep 2026, ₹6.38L Cr mcap) is 3.6x BSE\u0027s size (₹1.75L Cr). In H1 FY27, BSE grew revenue +49.0% and PAT +53.0% YoY vs NSE\u0027s +9.0% and +13.0%. Even modest share gains from NSE move BSE\u0027s earnings much faster.\u003c/li\u003e\u003cli\u003e\u003cb\u003eValuation discount to slower-growing NSE:\u003c/b\u003e After NSE listed and rerated to 59.2x TTM P/E, BSE at 57.1x P/E trades slightly cheaper against a direct listed benchmark while compounding profit 4x faster.\u003c/li\u003e\u003cli\u003e\u003cb\u003eOperating leverage and catalysts:\u003c/b\u003e Fixed exchange tech costs pushed PAT margins from 25.8% (FY24) to 48.3% (FY26) and 51.6% (H1 FY27). Key triggers: institutional co-location adoption, steady SENSEX options share, and StAR MF flows.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "tr-2",
                                          "span":  1,
                                          "accent":  "accent-red",
-                                         "title":  "02. RISKS TO THESIS (BY PRICE IMPACT)",
+                                         "title":  "04. RISKS TO THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eNSE liquidity moat and pushback:\u003c/b\u003e NSE still holds ~85%+ cash and ~90%+ derivatives share. As a newly listed peer chasing quarterly growth, NSE could turn more aggressive on fees, products or expiry competition.\u003c/li\u003e\u003cli\u003e\u003cb\u003eFurther SEBI F\u0026amp;O curbs:\u003c/b\u003e Tighter rules on weekly index options, contract sizes or retail margins hit BSE\u0027s primary profit engine directly.\u003c/li\u003e\u003cli\u003e\u003cb\u003eValuation compression at 57.1x P/E:\u003c/b\u003e High multiple leaves little buffer if options volumes stay soft for two consecutive quarters (Q2 FY27 revenue dipped 8.5% QoQ).\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "tr-3",
                                          "span":  2,
                                          "type":  "comparison",
-                                         "title":  "03. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
+                                         "title":  "05. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
                                          "chart":  {
                                                        "title":  "Intra-Firm: Revenue (₹ Cr) \u0026 PAT Margin",
                                                        "period":  "FY24 to FY26 (H1 FY27: 51.6%)",
@@ -99,7 +113,7 @@
                                          "id":  "tr-4",
                                          "span":  2,
                                          "accent":  "",
-                                         "title":  "04. EXIT TRIGGERS / WHAT I AM WATCHING",
+                                         "title":  "06. EXIT TRIGGERS / WHAT I AM WATCHING",
                                          "html":  "\u003cp\u003eTrim or exit if: (1) SEBI introduces direct curbs on SENSEX weekly expiries, (2) BSE loses index options share back to NSE for two straight quarters, or (3) P/E stretches well ahead of NSE and MCX while quarterly earnings growth slows.\u003c/p\u003e"
                                      }
                                  ]
@@ -153,24 +167,38 @@
                                    ],
                        "cards":  [
                                      {
+                                         "id":  "sedemac-biz",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "01. BUSINESS OVERVIEW",
+                                         "html":  "\u003cp\u003eDesigns and manufactures proprietary control intensive electronic control units (ECUs), including sensorless integrated starter generators (ISG), EV motor controllers for two and three wheelers, and industrial genset controllers. Core differentiation lies in in house control algorithms usually dominated by global Tier 1 suppliers.\u003c/p\u003e"
+                                     },
+                                     {
+                                         "id":  "sedemac-ind",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "02. INDUSTRY OUTLOOK (TO FY30)",
+                                         "html":  "\u003cp\u003eElectrification of Indian two and three wheelers, rising electronics content per vehicle and global demand for smart backup power controllers create a multi year runway through FY30. Domestic OEMs increasingly favor local IP owners with faster customization cycles.\u003c/p\u003e"
+                                     },
+                                     {
                                          "id":  "sed-1",
                                          "span":  1,
                                          "accent":  "accent-green",
-                                         "title":  "01. INVESTMENT THESIS (BY PRICE IMPACT)",
+                                         "title":  "03. INVESTMENT THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eProprietary IP in control-intensive ECUs:\u003c/b\u003e Builds sensorless motor control and integrated starter-generator (ISG) ECUs in-house, a niche usually held by global Tier-1s like Bosch. That IP drove 40.0% RoCE and 21.0% EBITDA margins in FY26 vs 11.5% at Uno Minda.\u003c/li\u003e\u003cli\u003e\u003cb\u003eFast earnings scaling post Mar 2026 listing:\u003c/b\u003e Revenue jumped +59.7% in FY26 to ₹1,058 Cr and PAT more than doubled to ₹103.6 Cr. H1 FY27 revenue already hit ₹711.0 Cr with ₹72.5 Cr PAT, tracking well ahead of FY26 run-rate.\u003c/li\u003e\u003cli\u003e\u003cb\u003eEV 2W/3W and global genset catalysts:\u003c/b\u003e Expanding EV traction controller content per vehicle and higher global genset controller adoption give multi-year growth visibility on a nearly debt-free balance sheet (0.11x D/E).\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "sed-2",
                                          "span":  1,
                                          "accent":  "accent-red",
-                                         "title":  "02. RISKS TO THESIS (BY PRICE IMPACT)",
+                                         "title":  "04. RISKS TO THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eSteep multiple leaves zero margin for error:\u003c/b\u003e At ~120x TTM P/E (~₹16,250 Cr mcap), Sedemac trades at a sharp premium to Sona BLW (~78x) and Bosch (~62x). Any slowdown below 30% revenue growth can trigger fast derating.\u003c/li\u003e\u003cli\u003e\u003cb\u003eHigh OEM customer concentration:\u003c/b\u003e Heavy dependence on top domestic two-wheeler and genset OEMs means model delays or vendor diversification hit quarterly volumes quickly.\u003c/li\u003e\u003cli\u003e\u003cb\u003eH1 FY27 margin dip:\u003c/b\u003e EBITDA margin eased from 21.0% in FY26 to 19.2% in H1 FY27; sustained component or R\u0026amp;D cost pressure would cap earnings upgrades.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "sed-3",
                                          "span":  2,
                                          "type":  "comparison",
-                                         "title":  "03. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
+                                         "title":  "05. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
                                          "chart":  {
                                                        "title":  "Intra-Firm: Revenue (₹ Cr) \u0026 EBITDA Margin",
                                                        "period":  "FY25 to H1 FY27 (Ann. ₹1,422 Cr)",
@@ -214,7 +242,7 @@
                                          "id":  "sed-4",
                                          "span":  2,
                                          "accent":  "",
-                                         "title":  "04. EXIT TRIGGERS / WHAT I AM WATCHING",
+                                         "title":  "06. EXIT TRIGGERS / WHAT I AM WATCHING",
                                          "html":  "\u003cp\u003eTrim or exit if: (1) YoY revenue growth drops below 30% for two straight quarters, (2) EBITDA margin slips below 18% on pricing pushback from OEMs, or (3) post-IPO lock-in expiry sparks heavy institutional supply while P/E stays above 110x.\u003c/p\u003e"
                                      }
                                  ]
@@ -244,24 +272,38 @@
                                    ],
                        "cards":  [
                                      {
+                                         "id":  "mcx-biz",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "01. BUSINESS OVERVIEW",
+                                         "html":  "\u003cp\u003eIndia\u0027s dominant commodity derivatives exchange with over 98% market share across bullion (gold, silver), energy (crude oil, natural gas) and base metals futures and options. Earns transaction fees, clearing income and float interest on an asset light digital trading platform.\u003c/p\u003e"
+                                     },
+                                     {
+                                         "id":  "mcx-ind",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "02. INDUSTRY OUTLOOK (TO FY30)",
+                                         "html":  "\u003cp\u003eRising retail and algorithmic participation in commodity options, expansion of institutional hedging by domestic manufacturers and new index or serial expiry products are expected to deepen Indian commodity derivatives liquidity through FY30.\u003c/p\u003e"
+                                     },
+                                     {
                                          "id":  "mcx-1",
                                          "span":  1,
                                          "accent":  "accent-green",
-                                         "title":  "01. INVESTMENT THESIS (BY PRICE IMPACT)",
+                                         "title":  "03. INVESTMENT THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eMonopoly with explosive operating leverage:\u003c/b\u003e Holds 98%+ share in Indian commodity derivatives. After moving off its legacy software platform, fixed tech costs turned revenue growth straight into profit: H1 FY27 revenue doubled (+100.8% YoY to ₹1,501.7 Cr) and PAT surged +116.4% to ₹868.0 Cr.\u003c/li\u003e\u003cli\u003e\u003cb\u003eBest return ratios among listed exchanges at parity P/E:\u003c/b\u003e At 57.6x TTM P/E, MCX trades right beside NSE (59.2x) and BSE (57.1x), yet delivers 53.0% RoE, 71.0% RoCE and the fastest earnings growth in the peer set.\u003c/li\u003e\u003cli\u003e\u003cb\u003eOptions volume and new contract catalysts:\u003c/b\u003e Bullion, crude oil and natural gas options keep broadening retail and algo participation, while newer serial/index contracts and institutional entry add upside.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "mcx-2",
                                          "span":  1,
                                          "accent":  "accent-red",
-                                         "title":  "02. RISKS TO THESIS (BY PRICE IMPACT)",
+                                         "title":  "04. RISKS TO THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eCommodity volatility cyclicality:\u003c/b\u003e Turnover spikes when gold, silver and crude swing sharply. A quiet stretch in global commodity prices cools options volumes and quarterly revenue fast.\u003c/li\u003e\u003cli\u003e\u003cb\u003eSEBI derivatives tightening:\u003c/b\u003e Any spillover of retail F\u0026amp;O curbs (higher margins, lot sizes or expiry changes) into commodity options would hit MCX\u0027s main growth driver.\u003c/li\u003e\u003cli\u003e\u003cb\u003eSingle-exchange tech and concentration risk:\u003c/b\u003e Any platform glitch or regulatory penalty on settlement operations would hurt trader confidence and compress the 57.6x multiple.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "mcx-3",
                                          "span":  2,
                                          "type":  "comparison",
-                                         "title":  "03. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
+                                         "title":  "05. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
                                          "chart":  {
                                                        "title":  "Intra-Firm: Revenue (₹ Cr) \u0026 EBITDA Margin",
                                                        "period":  "FY24 to FY26 (H1 FY27 PAT +116.4%)",
@@ -305,7 +347,7 @@
                                          "id":  "mcx-4",
                                          "span":  2,
                                          "accent":  "",
-                                         "title":  "04. EXIT TRIGGERS / WHAT I AM WATCHING",
+                                         "title":  "06. EXIT TRIGGERS / WHAT I AM WATCHING",
                                          "html":  "\u003cp\u003eTrim or exit if: (1) SEBI imposes direct retail curbs on bullion or energy options, (2) average daily options turnover declines sequentially for two quarters as commodity volatility cools, or (3) P/E expands well past 70x while earnings growth normalizes.\u003c/p\u003e"
                                      }
                                  ]
@@ -347,24 +389,38 @@
                                    ],
                        "cards":  [
                                      {
+                                         "id":  "krishana-biz",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "01. BUSINESS OVERVIEW",
+                                         "html":  "\u003cp\u003eBackward integrated phosphatic fertilizer manufacturer under the Ostwal Group, operating out of Meghnagar, Madhya Pradesh. Produces DAP, NPK complex fertilizers and SSP alongside captive sulphuric acid, phosphoric acid and beneficiated rock phosphate under the Bharat and Annadata brands.\u003c/p\u003e"
+                                     },
+                                     {
+                                         "id":  "krishana-ind",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "02. INDUSTRY OUTLOOK (TO FY30)",
+                                         "html":  "\u003cp\u003eBalanced soil nutrition demand, government focus on domestic import substitution in DAP and NPK, and steady rural acreage support domestic complex fertilizer volume growth through FY30. Backward integrated producers hold a structural cost edge over pure blenders.\u003c/p\u003e"
+                                     },
+                                     {
                                          "id":  "kri-1",
                                          "span":  1,
                                          "accent":  "accent-green",
-                                         "title":  "01. INVESTMENT THESIS (BY PRICE IMPACT)",
+                                         "title":  "03. INVESTMENT THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eBackward-integrated DAP/NPK scale-up:\u003c/b\u003e Produces its own sulphuric acid and phosphoric acid for complex fertilizers, protecting margins during rock-phosphate swings. Revenue jumped +78.0% in FY26 to ₹2,418 Cr while PAT more than doubled to ₹180.0 Cr.\u003c/li\u003e\u003cli\u003e\u003cb\u003eCheaper than sister peer MBAPL with higher RoE:\u003c/b\u003e At 31.4x TTM P/E and 38.8% RoE, Krishana trades at a ~28% P/E discount to group peer MBAPL (43.8x P/E, 31.5% RoE) despite higher TTM profit (₹241 Cr vs ₹202 Cr).\u003c/li\u003e\u003cli\u003e\u003cb\u003eH1 FY27 momentum and capacity ramp:\u003c/b\u003e H1 FY27 PAT reached ₹125.0 Cr (Q2 alone ₹77.9 Cr), showing full utilization of expanded DAP/NPK lines heading into the peak Rabi season.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "kri-2",
                                          "span":  1,
                                          "accent":  "accent-red",
-                                         "title":  "02. RISKS TO THESIS (BY PRICE IMPACT)",
+                                         "title":  "04. RISKS TO THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eHigh leverage and working-capital stretch:\u003c/b\u003e Debt-to-equity sits at 1.81x due to capex and subsidy receivables. Delayed government NBS subsidy payouts raise interest cost directly.\u003c/li\u003e\u003cli\u003e\u003cb\u003eSubsidy policy and raw material swings:\u003c/b\u003e Changes in Nutrient Based Subsidy (NBS) rates or sharp spikes in imported rock phosphate and ammonia can squeeze EBITDA margins (13.9% in FY24 to 12.3% in FY26).\u003c/li\u003e\u003cli\u003e\u003cb\u003eMonsoon and regional concentration:\u003c/b\u003e Heavy sales presence in Madhya Pradesh and adjoining states ties seasonal offtake closely to central India rainfall.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "kri-3",
                                          "span":  2,
                                          "type":  "comparison",
-                                         "title":  "03. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
+                                         "title":  "05. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
                                          "chart":  {
                                                        "title":  "Intra-Firm: Revenue (₹ Cr) \u0026 PAT Margin",
                                                        "period":  "FY24 to FY26 (TTM PAT ₹241 Cr)",
@@ -408,7 +464,7 @@
                                          "id":  "kri-4",
                                          "span":  2,
                                          "accent":  "",
-                                         "title":  "04. EXIT TRIGGERS / WHAT I AM WATCHING",
+                                         "title":  "06. EXIT TRIGGERS / WHAT I AM WATCHING",
                                          "html":  "\u003cp\u003eTrim or exit if: (1) government cuts DAP/NPK NBS subsidy rates sharply without matching raw material relief, (2) net debt climbs further instead of falling with ₹240+ Cr TTM PAT cash generation, or (3) EBITDA margin drops below 10% for two consecutive quarters.\u003c/p\u003e"
                                      }
                                  ]
@@ -416,7 +472,7 @@
                    {
                        "slug":  "arcil",
                        "symbol":  "ARCIL",
-                       "companyName":  "Asset Reconstruction Company (India)",
+                       "companyName":  "ARCIL",
                        "sector":  "Financial Services",
                        "status":  "Exited",
                        "entryPrice":  139.0,
@@ -450,24 +506,38 @@
                                    ],
                        "cards":  [
                                      {
+                                         "id":  "wockpharma-biz",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "01. BUSINESS OVERVIEW",
+                                         "html":  "\u003cp\u003eGlobal pharmaceutical and biotechnology company spanning specialty hospital antibiotics, biosimilars, diabetes formulations and UK/EU/India generics. Its key value driver is its novel anti infective NCE pipeline, led by Zaynich (WCK 5222), the first India discovered antibiotic to receive US FDA approval.\u003c/p\u003e"
+                                     },
+                                     {
+                                         "id":  "wockpharma-ind",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "02. INDUSTRY OUTLOOK (TO FY30)",
+                                         "html":  "\u003cp\u003eRising antimicrobial resistance (AMR) globally is creating urgent hospital demand for novel Gram negative antibiotics through FY30, with strong pricing power and regulatory incentives across the US, Europe and emerging hospital markets.\u003c/p\u003e"
+                                     },
+                                     {
                                          "id":  "woc-1",
                                          "span":  1,
                                          "accent":  "accent-green",
-                                         "title":  "01. INVESTMENT THESIS (BY PRICE IMPACT)",
+                                         "title":  "03. INVESTMENT THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eLandmark US FDA catalyst for Zaynich (WCK 5222):\u003c/b\u003e Became the first India-discovered NCE antibiotic to win US FDA approval (for complicated UTIs) and launched in Indian hospitals in Dec 2026. Global out-licensing or US commercial rollout can change earnings scale completely.\u003c/li\u003e\u003cli\u003e\u003cb\u003eClean earnings turnaround already visible:\u003c/b\u003e Swung from a ₹472 Cr net loss in FY24 to ₹199 Cr PAT in FY26 and ₹405 Cr TTM PAT as EBITDA margins expanded from 8.7% to 20.4%.\u003c/li\u003e\u003cli\u003e\u003cb\u003eNovel pipeline optionality beyond generics:\u003c/b\u003e Follow-on hospital antibiotics (Miqnaf and WCK 4873) give Wockhardt a specialty NCE profile closer to innovator pharma than pure generics like Lupin or Cipla.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "woc-2",
                                          "span":  1,
                                          "accent":  "accent-red",
-                                         "title":  "02. RISKS TO THESIS (BY PRICE IMPACT)",
+                                         "title":  "04. RISKS TO THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eCommercial execution priced at ~90x P/E:\u003c/b\u003e At ~₹36,490 Cr mcap (~90.1x TTM P/E vs 40x at Cipla and 48.5x at Glenmark), the stock already prices in meaningful Zaynich ramp-up. Slow hospital adoption or weak US licensing terms would trigger a sharp pullback.\u003c/li\u003e\u003cli\u003e\u003cb\u003eDebt overhang still being cleared:\u003c/b\u003e Consolidated borrowings sit around ₹2,150 Cr; high R\u0026amp;D and launch spend must be funded without slipping back into cash burn.\u003c/li\u003e\u003cli\u003e\u003cb\u003eRegulatory and USFDA plant compliance:\u003c/b\u003e Past USFDA scrutiny on manufacturing sites means any new observation can delay global commercial supply.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "woc-3",
                                          "span":  2,
                                          "type":  "comparison",
-                                         "title":  "03. INTRA-FIRM TREND \u0026 PEER COMPARISON (TTM / DEC 2026)",
+                                         "title":  "05. INTRA-FIRM TREND \u0026 PEER COMPARISON (TTM / DEC 2026)",
                                          "chart":  {
                                                        "title":  "Intra-Firm: Revenue (₹ Cr) \u0026 EBITDA Margin",
                                                        "period":  "FY24 to FY26 (TTM Margin 20.4%)",
@@ -511,7 +581,7 @@
                                          "id":  "woc-4",
                                          "span":  2,
                                          "accent":  "",
-                                         "title":  "04. EXIT TRIGGERS / WHAT I AM WATCHING",
+                                         "title":  "06. EXIT TRIGGERS / WHAT I AM WATCHING",
                                          "html":  "\u003cp\u003eTrim or exit if: (1) US commercial partnership or licensing terms for Zaynich disappoint on upfront fees or royalty split, (2) initial India hospital traction stalls over the next two quarters, or (3) core EBITDA margins slip back below 16%.\u003c/p\u003e"
                                      }
                                  ]
@@ -541,24 +611,38 @@
                                    ],
                        "cards":  [
                                      {
+                                         "id":  "hdfcbank-biz",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "01. BUSINESS OVERVIEW",
+                                         "html":  "\u003cp\u003eIndia\u0027s largest private sector bank by assets (₹43.6L Cr) with a nationwide retail deposit franchise, corporate and MSME lending book, credit cards, mortgages and financial services subsidiaries. Following its merger with HDFC Ltd, the bank is steadily normalizing its credit deposit ratio.\u003c/p\u003e"
+                                     },
+                                     {
+                                         "id":  "hdfcbank-ind",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "02. INDUSTRY OUTLOOK (TO FY30)",
+                                         "html":  "\u003cp\u003eIndian banking credit is expected to compound in line with nominal GDP growth through FY30, led by formalization, retail mortgages, MSME credit and wealth penetration. Large private banks with strong underwriting and branch reach continue gaining share over time.\u003c/p\u003e"
+                                     },
+                                     {
                                          "id":  "hdf-1",
                                          "span":  1,
                                          "accent":  "accent-green",
-                                         "title":  "01. INVESTMENT THESIS (BY PRICE IMPACT)",
+                                         "title":  "03. INVESTMENT THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003ePost-merger CD ratio overhang is finally clearing:\u003c/b\u003e Brought the Credit-Deposit ratio down from 110% in FY24 to 95% in FY26 and ~94% in H1 FY27. Once CD settles near ~90%, loan growth can accelerate back ahead of system growth.\u003c/li\u003e\u003cli\u003e\u003cb\u003eValuation discount to ICICI Bank creates mean-reversion room:\u003c/b\u003e Trades at ~2.6x P/B and ~19.0x P/E vs ICICI Bank at 3.15x P/B and 20.5x P/E, despite clean 1.17% GNPA and steady ~1.9% RoA.\u003c/li\u003e\u003cli\u003e\u003cb\u003eHigh-cost HDFC borrowings rolling off as NIM catalyst:\u003c/b\u003e Replacing legacy wholesale bonds with retail deposits should lift NIM back toward 3.5%+ over FY27 to FY28 and drive a rerating closer to Kotak (24.0x P/E).\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "hdf-2",
                                          "span":  1,
                                          "accent":  "accent-red",
-                                         "title":  "02. RISKS TO THESIS (BY PRICE IMPACT)",
+                                         "title":  "04. RISKS TO THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eNear-term NIM compression:\u003c/b\u003e NIM eased from 3.50% in FY25 to 3.38% in FY26 and 3.26% in Q1 FY27 as RBI rate cuts repriced loans faster than term deposits.\u003c/li\u003e\u003cli\u003e\u003cb\u003eIntense deposit competition:\u003c/b\u003e Slow CASA growth across Indian banks forces HDFC Bank to price deposits competitively to keep bringing its CD ratio down.\u003c/li\u003e\u003cli\u003e\u003cb\u003eSlower compounding off a ₹43.6L Cr asset base:\u003c/b\u003e FY26 PAT grew +10.9% (₹74,671 Cr); if credit growth lags ICICI Bank for another year, the valuation gap could persist.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "hdf-3",
                                          "span":  2,
                                          "type":  "comparison",
-                                         "title":  "03. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
+                                         "title":  "05. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
                                          "chart":  {
                                                        "title":  "Intra-Firm: PAT (₹ \u0027000 Cr) \u0026 RoA %",
                                                        "period":  "FY24 to FY26 (CD Ratio 110% to 95%)",
@@ -602,7 +686,7 @@
                                          "id":  "hdf-4",
                                          "span":  2,
                                          "accent":  "",
-                                         "title":  "04. EXIT TRIGGERS / WHAT I AM WATCHING",
+                                         "title":  "06. EXIT TRIGGERS / WHAT I AM WATCHING",
                                          "html":  "\u003cp\u003eTrim or exit if: (1) NIM falls below 3.15% without signs of bottoming, (2) quarterly loan growth continues trailing system credit growth well into FY27 despite lower CD ratio, or (3) unsecured retail slippages push GNPA above 1.5%.\u003c/p\u003e"
                                      }
                                  ]
@@ -632,24 +716,38 @@
                                    ],
                        "cards":  [
                                      {
+                                         "id":  "acutaas-biz",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "01. BUSINESS OVERVIEW",
+                                         "html":  "\u003cp\u003eSpecialty chemical and CDMO manufacturer (formerly Ami Organics) supplying advanced pharmaceutical intermediates to global innovator and generic drug makers, alongside newly commercialized verticals in semiconductor chemicals (South Korea plant) and battery electrolyte additives.\u003c/p\u003e"
+                                     },
+                                     {
+                                         "id":  "acutaas-ind",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "02. INDUSTRY OUTLOOK (TO FY30)",
+                                         "html":  "\u003cp\u003eGlobal pharma outsourcing under China plus one supply diversification and rising demand for high purity semiconductor and EV battery chemicals provide strong multi year specialty chemical tailwinds through FY30.\u003c/p\u003e"
+                                     },
+                                     {
                                          "id":  "acu-1",
                                          "span":  1,
                                          "accent":  "accent-green",
-                                         "title":  "01. INVESTMENT THESIS (BY PRICE IMPACT)",
+                                         "title":  "03. INVESTMENT THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eBreakout margin expansion in CDMO \u0026amp; intermediates:\u003c/b\u003e Formerly Ami Organics, Acutaas shifted heavily toward high-margin pharma intermediates and CDMO. FY26 PAT jumped +123% to ₹356.4 Cr as EBITDA margins climbed from 12.8% (FY24) to 39.0% (FY26), with H1 FY27 PAT up another +71% YoY to ₹198.1 Cr.\u003c/li\u003e\u003cli\u003e\u003cb\u003eUpward FY27 guidance and new tech verticals:\u003c/b\u003e Management raised FY27 revenue growth guidance from 25% to ~30% (38% to 40% EBITDA margin) while commercializing South Korea semiconductor chemicals and battery electrolyte additives.\u003c/li\u003e\u003cli\u003e\u003cb\u003eSuperior profitability at a discount to larger CDMO peers:\u003c/b\u003e Trades at ~81.5x TTM P/E vs Divi\u0027s Labs (~99x) and Laurus Labs (~116x), while delivering higher EBITDA margins (39.0% vs 27% to 32%) and 24.1% RoE on a debt-free balance sheet (0.02x D/E).\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "acu-2",
                                          "span":  1,
                                          "accent":  "accent-red",
-                                         "title":  "02. RISKS TO THESIS (BY PRICE IMPACT)",
+                                         "title":  "04. RISKS TO THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003ePeak-margin sustainability risk:\u003c/b\u003e EBITDA margins more than tripled in two years (12.8% to 39.0%). Any normalization in key CDMO contract pricing or product mix could compress both earnings and the 81.5x multiple.\u003c/li\u003e\u003cli\u003e\u003cb\u003eExecution in non-pharma adjacencies:\u003c/b\u003e Semiconductor chemicals and battery electrolytes require long customer qualification cycles; delays would push out the next growth leg.\u003c/li\u003e\u003cli\u003e\u003cb\u003eCustomer and molecule concentration:\u003c/b\u003e Heavy contribution from top innovator CDMO molecules creates lumpiness if a client trims inventory.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "acu-3",
                                          "span":  2,
                                          "type":  "comparison",
-                                         "title":  "03. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
+                                         "title":  "05. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
                                          "chart":  {
                                                        "title":  "Intra-Firm: Revenue (₹ Cr) \u0026 EBITDA Margin",
                                                        "period":  "FY24 to FY26 (H1 FY27 Margin 37.7%)",
@@ -693,7 +791,7 @@
                                          "id":  "acu-4",
                                          "span":  2,
                                          "accent":  "",
-                                         "title":  "04. EXIT TRIGGERS / WHAT I AM WATCHING",
+                                         "title":  "06. EXIT TRIGGERS / WHAT I AM WATCHING",
                                          "html":  "\u003cp\u003eTrim or exit if: (1) EBITDA margin drops below 33% for two straight quarters, (2) management walks back its 30% FY27 revenue growth guidance, or (3) semiconductor/electrolyte ramp slips past FY28 with no commercial orders.\u003c/p\u003e"
                                      }
                                  ]
@@ -723,24 +821,38 @@
                                    ],
                        "cards":  [
                                      {
+                                         "id":  "pinelabs-biz",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "01. BUSINESS OVERVIEW",
+                                         "html":  "\u003cp\u003eMerchant commerce and payments platform operating in store smart POS terminals, instant EMI and affordability checkout networks, online payment gateways and Qwikcilver prepaid/gift card issuing across India, Southeast Asia and the Middle East.\u003c/p\u003e"
+                                     },
+                                     {
+                                         "id":  "pinelabs-ind",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "02. INDUSTRY OUTLOOK (TO FY30)",
+                                         "html":  "\u003cp\u003eDigital checkout penetration, merchant software adoption, credit on UPI and embedded point of sale affordability financing across organized and mid market retail are set to scale rapidly across India and APAC through FY30.\u003c/p\u003e"
+                                     },
+                                     {
                                          "id":  "pin-1",
                                          "span":  1,
                                          "accent":  "accent-green",
-                                         "title":  "01. INVESTMENT THESIS (BY PRICE IMPACT)",
+                                         "title":  "03. INVESTMENT THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003ePost-IPO correction into a profitable inflection:\u003c/b\u003e Listed at ₹242 (Nov 2025, IPO ₹221) and corrected ~28% below issue price to ₹158.5 while the business actually turned profitable: FY26 revenue grew +19% to ₹2,711 Cr, Adj. EBITDA jumped +57% to ₹559 Cr (20.6% margin) and PAT swung to ₹113 Cr.\u003c/li\u003e\u003cli\u003e\u003cb\u003eSticky merchant ecosystem with software upsell:\u003c/b\u003e Dominant in-store POS, affordability/EMI checkout, and Qwikcilver issuing/gift cards create recurring SaaS-like take rates across large retail chains and banks.\u003c/li\u003e\u003cli\u003e\u003cb\u003eOperating leverage showing up in FY27:\u003c/b\u003e Q1 FY27 revenue grew +19.6% YoY to ₹736.9 Cr while quarterly PAT jumped 4x YoY to ₹19.6 Cr, showing fixed tech costs starting to scale like Paytm (121.5x P/E) at a lower ₹18,240 Cr mcap.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "pin-2",
                                          "span":  1,
                                          "accent":  "accent-red",
-                                         "title":  "02. RISKS TO THESIS (BY PRICE IMPACT)",
+                                         "title":  "04. RISKS TO THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eStill expensive on reported earnings:\u003c/b\u003e At ~113x TTM P/E, Pine Labs needs sustained 40%+ PAT growth to justify its multiple vs cash-generative payment infra peers like CMS Info (11.1x) and Infibeam (13.7x).\u003c/li\u003e\u003cli\u003e\u003cb\u003eZero-MDR UPI and hardware competition:\u003c/b\u003e Aggressive POS and soundbox pricing from Paytm, PhonePe and Razorpay can cap merchant subscription fees and take rates.\u003c/li\u003e\u003cli\u003e\u003cb\u003ePost-IPO PE/VC supply overhang:\u003c/b\u003e Early institutional investors still hold large stakes after the Nov 2025 IPO, creating potential block-deal pressure on rallies.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "pin-3",
                                          "span":  2,
                                          "type":  "comparison",
-                                         "title":  "03. INTRA-FIRM TREND \u0026 PEER COMPARISON (FY26 / DEC 2026)",
+                                         "title":  "05. INTRA-FIRM TREND \u0026 PEER COMPARISON (FY26 / DEC 2026)",
                                          "chart":  {
                                                        "title":  "Intra-Firm: Revenue (₹ Cr) \u0026 Adj. EBITDA Margin",
                                                        "period":  "FY24 to FY26 (Q1 FY27 Rev +19.6%)",
@@ -784,7 +896,7 @@
                                          "id":  "pin-4",
                                          "span":  2,
                                          "accent":  "",
-                                         "title":  "04. EXIT TRIGGERS / WHAT I AM WATCHING",
+                                         "title":  "06. EXIT TRIGGERS / WHAT I AM WATCHING",
                                          "html":  "\u003cp\u003eTrim or exit if: (1) revenue growth dips below 15% YoY for two quarters, (2) quarterly PAT turns negative again or ESOP costs stay elevated, or (3) stock breaks decisively below ₹140 without operational improvement.\u003c/p\u003e"
                                      }
                                  ]
@@ -814,24 +926,38 @@
                                    ],
                        "cards":  [
                                      {
+                                         "id":  "mbapl-biz",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "01. BUSINESS OVERVIEW",
+                                         "html":  "\u003cp\u003eBackward integrated phosphatic fertilizer producer under the Ostwal Group with manufacturing hubs in Sagar and Banda, Madhya Pradesh. Manufactures DAP, NPK complex fertilizers and SSP supported by captive beneficiated rock phosphate, sulphuric acid and phosphoric acid plants.\u003c/p\u003e"
+                                     },
+                                     {
+                                         "id":  "mbapl-ind",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "02. INDUSTRY OUTLOOK (TO FY30)",
+                                         "html":  "\u003cp\u003eIndia\u0027s structural reliance on imported phosphatic fertilizers creates sustained domestic demand for integrated local DAP and NPK capacity through FY30, reinforced by rising agricultural productivity initiatives and green ammonia adoption.\u003c/p\u003e"
+                                     },
+                                     {
                                          "id":  "mba-1",
                                          "span":  1,
                                          "accent":  "accent-green",
-                                         "title":  "01. INVESTMENT THESIS (BY PRICE IMPACT)",
+                                         "title":  "03. INVESTMENT THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eRapid capacity ramp in integrated DAP/NPK:\u003c/b\u003e Backward-integrated into beneficiated rock phosphate, sulphuric acid and phosphoric acid (Ostwal Group). Commercial ramp of new DAP/NPK lines pushed FY26 revenue up +76.3% to ₹1,867 Cr and PAT up +161% to ₹150.2 Cr.\u003c/li\u003e\u003cli\u003e\u003cb\u003eExplosive Q2 FY27 earnings acceleration:\u003c/b\u003e Q2 FY27 revenue jumped +58.9% YoY to ₹715 Cr with PAT surging +155.6% YoY to ₹77.8 Cr, taking TTM PAT past ₹202 Cr.\u003c/li\u003e\u003cli\u003e\u003cb\u003eHigh return ratios for a fertilizer maker:\u003c/b\u003e Backward integration lifted FY26 RoE to 31.5%, more than double diversified agri peers like EID Parry (14.3%) and DCM Shriram (14.5%).\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "mba-2",
                                          "span":  1,
                                          "accent":  "accent-red",
-                                         "title":  "02. RISKS TO THESIS (BY PRICE IMPACT)",
+                                         "title":  "04. RISKS TO THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eRich valuation vs group peer Krishana:\u003c/b\u003e At 43.8x TTM P/E (~₹8,854 Cr mcap), MBAPL trades at a ~40% premium to sister company Krishana Phoschem (31.4x P/E, 38.8% RoE), leaving tighter upside if growth cools.\u003c/li\u003e\u003cli\u003e\u003cb\u003eSubsidy and input price cyclicality:\u003c/b\u003e Fertilizer margins depend on timely government NBS payouts and imported raw material spreads; FY24 saw PAT drop sharply during global destocking.\u003c/li\u003e\u003cli\u003e\u003cb\u003eDuplicate group exposure in portfolio:\u003c/b\u003e Holding both MBAPL and Krishana concentrates exposure to the same Ostwal Group management, geography and NBS policy cycle.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "mba-3",
                                          "span":  2,
                                          "type":  "comparison",
-                                         "title":  "03. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
+                                         "title":  "05. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
                                          "chart":  {
                                                        "title":  "Intra-Firm: Revenue (₹ Cr) \u0026 EBITDA Margin",
                                                        "period":  "FY24 to FY26 (Q2 FY27 PAT +155.6%)",
@@ -875,7 +1001,7 @@
                                          "id":  "mba-4",
                                          "span":  2,
                                          "accent":  "",
-                                         "title":  "04. EXIT TRIGGERS / WHAT I AM WATCHING",
+                                         "title":  "06. EXIT TRIGGERS / WHAT I AM WATCHING",
                                          "html":  "\u003cp\u003eTrim or switch into Krishana if: (1) P/E gap vs Krishana widens past 15 turns without faster capacity growth, (2) NBS subsidy revision cuts DAP/NPK contribution per tonne, or (3) quarterly EBITDA margin falls below 11%.\u003c/p\u003e"
                                      }
                                  ]
@@ -905,24 +1031,38 @@
                                    ],
                        "cards":  [
                                      {
+                                         "id":  "ltfoods-biz",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "01. BUSINESS OVERVIEW",
+                                         "html":  "\u003cp\u003eGlobal branded specialty rice and consumer food company best known for Daawat in India and Royal in North America (over 50% US basmati market share), alongside expanding convenience ready to heat meals and organic food ingredients across 80+ countries.\u003c/p\u003e"
+                                     },
+                                     {
+                                         "id":  "ltfoods-ind",
+                                         "span":  1,
+                                         "accent":  "",
+                                         "title":  "02. INDUSTRY OUTLOOK (TO FY30)",
+                                         "html":  "\u003cp\u003eShift from loose to packaged branded basmati in India, steady diaspora and mainstream specialty rice consumption in the US and Europe, and rising demand for convenient ready to heat ethnic meals support global branded growth through FY30.\u003c/p\u003e"
+                                     },
+                                     {
                                          "id":  "ltf-1",
                                          "span":  1,
                                          "accent":  "accent-green",
-                                         "title":  "01. INVESTMENT THESIS (BY PRICE IMPACT)",
+                                         "title":  "03. INVESTMENT THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eGlobal branded basmati leader crossing ₹12,000 Cr scale:\u003c/b\u003e Owns Daawat (India) and Royal (50%+ share in US basmati). Revenue grew from ₹8,681 Cr (FY24) to ₹12,102 Cr (FY26), nearly 2x peer KRBL\u0027s ₹6,226 Cr, with H1 FY27 revenue up to ₹6,414 Cr and PAT ₹364 Cr.\u003c/li\u003e\u003cli\u003e\u003cb\u003eHigher-margin convenience and organic mix:\u003c/b\u003e Expanding ready-to-heat pouches, jasmine/specialty rice and organic foods in the US and Europe shifts LT Foods gradually from commodity milling to packaged FMCG, supporting its 21.9x P/E and 15.7% RoE.\u003c/li\u003e\u003cli\u003e\u003cb\u003eCleaner balance sheet and freight relief:\u003c/b\u003e Lower debt and stabilizing Red Sea/container freight costs helped H1 FY27 EBITDA margin improve to 11.2% (vs 10.6% in FY26).\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "ltf-2",
                                          "span":  1,
                                          "accent":  "accent-red",
-                                         "title":  "02. RISKS TO THESIS (BY PRICE IMPACT)",
+                                         "title":  "04. RISKS TO THESIS (BY PRICE IMPACT)",
                                          "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eUS tariff and global export friction:\u003c/b\u003e Heavy North America and Europe revenue exposure leaves margins vulnerable to US import tariffs, shipping disruptions or INR appreciation.\u003c/li\u003e\u003cli\u003e\u003cb\u003eValuation premium to KRBL:\u003c/b\u003e Trades at 21.9x P/E vs KRBL at 10.5x; if revenue growth slips into single digits or EBITDA margins stall near 10%, the stock can de-rate toward pure rice millers.\u003c/li\u003e\u003cli\u003e\u003cb\u003ePaddy procurement and working-capital intensity:\u003c/b\u003e Ageing basmati requires high seasonal inventory funding, leaving cash flows sensitive to paddy crop inflation.\u003c/li\u003e\u003c/ol\u003e"
                                      },
                                      {
                                          "id":  "ltf-3",
                                          "span":  2,
                                          "type":  "comparison",
-                                         "title":  "03. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
+                                         "title":  "05. INTRA-FIRM TREND \u0026 PEER COMPARISON (H1 FY27 / DEC 2026)",
                                          "chart":  {
                                                        "title":  "Intra-Firm: Revenue (₹ \u0027000 Cr) \u0026 EBITDA Margin",
                                                        "period":  "FY24 to FY26 (H1 FY27 Margin 11.2%)",
@@ -966,99 +1106,8 @@
                                          "id":  "ltf-4",
                                          "span":  2,
                                          "accent":  "",
-                                         "title":  "04. EXIT TRIGGERS / WHAT I AM WATCHING",
+                                         "title":  "06. EXIT TRIGGERS / WHAT I AM WATCHING",
                                          "html":  "\u003cp\u003eTrim or exit if: (1) adverse US tariffs or export curbs hit Royal brand volumes in North America, (2) EBITDA margin drops below 10.0% on paddy or freight inflation, or (3) revenue growth slows below 8% YoY for two quarters.\u003c/p\u003e"
-                                     }
-                                 ]
-                   },
-                   {
-                       "slug":  "coalindia",
-                       "symbol":  "COALINDIA",
-                       "companyName":  "Coal India Ltd.",
-                       "sector":  "Energy",
-                       "status":  "Open",
-                       "entryPrice":  401.8,
-                       "currentOrExitPrice":  388.75,
-                       "returnPct":  -3.25,
-                       "peLabel":  "P/E \u0026 Div. Yield",
-                       "peSummary":  "7.2x P/E | 6.8% Yield",
-                       "asOf":  "Dec 2026",
-                       "sheetReady":  true,
-                       "sources":  [
-                                       {
-                                           "label":  "Coal India FY26 \u0026 Q2 FY27 Filings",
-                                           "url":  "https://www.bseindia.com"
-                                       },
-                                       {
-                                           "label":  "Screener.in (Coal India Consolidated)",
-                                           "url":  "https://www.screener.in/company/COALINDIA/consolidated/"
-                                       }
-                                   ],
-                       "cards":  [
-                                     {
-                                         "id":  "cil-1",
-                                         "span":  1,
-                                         "accent":  "accent-green",
-                                         "title":  "01. INVESTMENT THESIS (BY PRICE IMPACT)",
-                                         "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eHigh cash yield with cheap downside cushion:\u003c/b\u003e Trades at 7.2x TTM P/E with a 6.8% dividend yield, 27.0% RoE and near-zero debt (0.12x D/E). Compared to NTPC (11.4x P/E, 2.9% yield) and Power Grid (15.4x P/E, 3.4% yield), Coal India pays you to wait.\u003c/li\u003e\u003cli\u003e\u003cb\u003eBase-load power demand stays sticky through 2030:\u003c/b\u003e Despite rapid solar additions, India\u0027s evening peak load and industrial power demand keep thermal coal dispatch volumes steady near record levels (FY26 revenue ₹1.72L Cr, PAT ₹33,471 Cr).\u003c/li\u003e\u003cli\u003e\u003cb\u003eE-auction realizations and subsidiary unlocking catalysts:\u003c/b\u003e Any uptick in non-power e-auction premiums or value unlocking via BCCL/CMPDI listings acts as a direct trigger for multiple expansion from 7x.\u003c/li\u003e\u003c/ol\u003e"
-                                     },
-                                     {
-                                         "id":  "cil-2",
-                                         "span":  1,
-                                         "accent":  "accent-red",
-                                         "title":  "02. RISKS TO THESIS (BY PRICE IMPACT)",
-                                         "html":  "\u003col\u003e\u003cli\u003e\u003cb\u003eSoft e-auction premiums and flat margins:\u003c/b\u003e EBITDA margin cooled from 32.8% in FY24 to 24.8% in FY26 as international coal prices normalized and e-auction spreads narrowed (Q2 FY27 PAT ₹6,516 Cr).\u003c/li\u003e\u003cli\u003e\u003cb\u003eLong-term ESG and renewable cap on multiple:\u003c/b\u003e Global institutional exclusions on thermal coal and rising captive mine supply keep P/E structurally capped in the 7x to 9x band.\u003c/li\u003e\u003cli\u003e\u003cb\u003ePSU wage and FSA pricing risk:\u003c/b\u003e Periodic wage revisions and regulated Fuel Supply Agreement (FSA) pricing limit operating leverage during lean demand quarters.\u003c/li\u003e\u003c/ol\u003e"
-                                     },
-                                     {
-                                         "id":  "cil-3",
-                                         "span":  2,
-                                         "type":  "comparison",
-                                         "title":  "03. INTRA-FIRM TREND \u0026 PEER COMPARISON (FY26 / DEC 2026)",
-                                         "chart":  {
-                                                       "title":  "Intra-Firm: Revenue (₹ \u0027000 Cr) \u0026 EBITDA Margin",
-                                                       "period":  "FY24 to FY26 (6.8% Div. Yield)",
-                                                       "bars":  [
-                                                                    {
-                                                                        "label":  "FY24",
-                                                                        "value":  143.4,
-                                                                        "display":  "143k"
-                                                                    },
-                                                                    {
-                                                                        "label":  "FY25",
-                                                                        "value":  168.4,
-                                                                        "display":  "168k"
-                                                                    },
-                                                                    {
-                                                                        "label":  "FY26",
-                                                                        "value":  171.8,
-                                                                        "display":  "172k"
-                                                                    }
-                                                                ],
-                                                       "line":  [
-                                                                    {
-                                                                        "value":  32.8,
-                                                                        "display":  "32.8%"
-                                                                    },
-                                                                    {
-                                                                        "value":  24.5,
-                                                                        "display":  "24.5%"
-                                                                    },
-                                                                    {
-                                                                        "value":  24.8,
-                                                                        "display":  "24.8%"
-                                                                    }
-                                                                ]
-                                                   },
-                                         "peerTitle":  "Inter-Firm: PSU Energy \u0026 Mining Peers (Dec 2026)",
-                                         "peerTableHtml":  "\u003ctable class=\"mini-table tabular\"\u003e\u003cthead\u003e\u003ctr\u003e\u003cth\u003ePeer\u003c/th\u003e\u003cth class=\"num\"\u003eFY26 Rev\u003c/th\u003e\u003cth class=\"num\"\u003eEBITDA %\u003c/th\u003e\u003cth class=\"num\"\u003eRoE %\u003c/th\u003e\u003cth class=\"num\"\u003eDiv. Yield\u003c/th\u003e\u003cth class=\"num\"\u003eTTM P/E\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr class=\"highlight-row\"\u003e\u003ctd\u003eCoal India\u003c/td\u003e\u003ctd class=\"num\"\u003e₹1,71,848 Cr\u003c/td\u003e\u003ctd class=\"num\"\u003e24.8%\u003c/td\u003e\u003ctd class=\"num pos\"\u003e27.0%\u003c/td\u003e\u003ctd class=\"num pos\"\u003e6.8%\u003c/td\u003e\u003ctd class=\"num pos\"\u003e7.2x\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eNMDC\u003c/td\u003e\u003ctd class=\"num\"\u003e₹32,071 Cr\u003c/td\u003e\u003ctd class=\"num\"\u003e28.6%\u003c/td\u003e\u003ctd class=\"num\"\u003e22.6%\u003c/td\u003e\u003ctd class=\"num\"\u003e5.2%\u003c/td\u003e\u003ctd class=\"num\"\u003e7.9x\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eNTPC\u003c/td\u003e\u003ctd class=\"num\"\u003e₹1,87,385 Cr\u003c/td\u003e\u003ctd class=\"num\"\u003e30.1%\u003c/td\u003e\u003ctd class=\"num\"\u003e13.4%\u003c/td\u003e\u003ctd class=\"num\"\u003e2.9%\u003c/td\u003e\u003ctd class=\"num\"\u003e11.4x\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003ePower Grid\u003c/td\u003e\u003ctd class=\"num\"\u003e₹46,733 Cr\u003c/td\u003e\u003ctd class=\"num pos\"\u003e81.3%\u003c/td\u003e\u003ctd class=\"num\"\u003e17.6%\u003c/td\u003e\u003ctd class=\"num\"\u003e3.4%\u003c/td\u003e\u003ctd class=\"num\"\u003e15.4x\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e",
-                                         "takeaway":  "\u003cstrong\u003eTakeaway:\u003c/strong\u003e Portfolio defensive anchor: highest RoE (27.0%), highest cash dividend yield (6.8%) and lowest P/E (7.2x) across major PSU energy and mining peers."
-                                     },
-                                     {
-                                         "id":  "cil-4",
-                                         "span":  2,
-                                         "accent":  "",
-                                         "title":  "04. EXIT TRIGGERS / WHAT I AM WATCHING",
-                                         "html":  "\u003cp\u003eTrim or exit if: (1) e-auction premiums compress further and push annual PAT below ₹28,000 Cr, (2) dividend payout ratio is cut to fund unrelated green capex, or (3) better high-growth equity opportunities require rotating out of this defensive yield holding.\u003c/p\u003e"
                                      }
                                  ]
                    },
@@ -1330,7 +1379,7 @@
                  },
                  {
                      "slug":  "arcil",
-                     "company":  "ARCIL (Asset Reconstruction Company India)",
+                     "company":  "ARCIL",
                      "allotted":  true,
                      "range52w":  "₹113.25 - ₹164.90",
                      "ipoPrice":  139,
@@ -1577,7 +1626,7 @@
                                    }
                                ],
                      "cmp":  84.34,
-                     "exitStatus":  "Partial Exit",
+                     "exitStatus":  "Exited",
                      "bseCode":  "544894"
                  },
                  {
@@ -1588,7 +1637,7 @@
                      "range52w":  "₹320.00 - ₹446.00",
                      "ipoPrice":  254,
                      "exitPrice":  413,
-                     "profitPct":  62.6,
+                     "profitPct":  52.07,
                      "gmp":  46,
                      "listingDate":  "17 Sep 2026",
                      "reportDate":  "Sep 2026",
@@ -1707,8 +1756,9 @@
                                    }
                                ],
                      "cmp":  359.5,
-                     "exitStatus":  "Exited",
-                     "bseCode":  "544917"
+                     "exitStatus":  "Partial Exit",
+                     "bseCode":  "544917",
+                     "blendedNote":  "1 lot exited at ₹413, 1 lot held"
                  },
                  {
                      "slug":  "sbi-funds-management",
@@ -2210,7 +2260,7 @@
                                    }
                                ],
                      "cmp":  1103,
-                     "exitStatus":  "Partial Exit",
+                     "exitStatus":  "Exited",
                      "nseTicker":  "ENCUBE",
                      "bseCode":  "545047"
                  },
@@ -2220,8 +2270,8 @@
                      "allotted":  true,
                      "range52w":  "₹1,352.10 - ₹1,489.70",
                      "ipoPrice":  1119,
-                     "exitPrice":  1416,
-                     "profitPct":  26.54,
+                     "exitPrice":  1392.5,
+                     "profitPct":  23.07,
                      "gmp":  248,
                      "listingDate":  "28 Oct 2026",
                      "reportDate":  "Oct 2026",
@@ -2338,7 +2388,8 @@
                      "cmp":  1361.9,
                      "exitStatus":  "Partial Exit",
                      "nseTicker":  "JPL",
-                     "bseCode":  "545004"
+                     "bseCode":  "545004",
+                     "blendedNote":  "1 sNII lot exited at ₹1,392.5 avg, 1 sNII lot held"
                  },
                  {
                      "slug":  "incred",
@@ -2347,7 +2398,7 @@
                      "range52w":  "₹127.00 - ₹159.00",
                      "ipoPrice":  130,
                      "exitPrice":  136,
-                     "profitPct":  4.62,
+                     "profitPct":  7.29,
                      "gmp":  2,
                      "listingDate":  "16 Dec 2026",
                      "reportDate":  "Dec 2026",
@@ -2464,7 +2515,8 @@
                      "cmp":  146,
                      "exitStatus":  "Partial Exit",
                      "nseTicker":  "INCRDFIN",
-                     "bseCode":  "545063"
+                     "bseCode":  "545063",
+                     "blendedNote":  "75 shares exited at ₹136, 40 shares held"
                  },
                  {
                      "slug":  "hero-motors",
