@@ -62,17 +62,38 @@
   <!-- Main Dynamic Content Root -->
   <main id="app" class="container main-content" aria-live="polite"></main>
 
-  <!-- Subtle Footer (Discreet Owner Access Link) -->
+  <!-- Global SEBI-Standard Disclaimer Footer (Zero visible edit controls for visitors) -->
   <footer class="site-footer no-print">
     <div class="container footer-inner">
       <p class="footer-note">
-        Personal record of FY26 equity trades, IPO applications and company notes. Maintained for educational and portfolio reference only; not investment advice.
+        <strong>Disclaimer:</strong> I am not a SEBI registered Investment Adviser (IA) or Research Analyst (RA). This website is a personal investment journal maintained strictly for educational and portfolio documentation purposes and does not constitute investment advice or a recommendation to buy, sell, or hold any security. Investment in securities market are subject to market risks, and past performance is not indicative of future results. Please consult a SEBI registered financial adviser before making any investment decision.
       </p>
-      <div class="footer-links">
-        <button id="owner-unlock-btn" class="footer-subtle-btn" title="Shortcut: Ctrl + Shift + E">Owner Edit</button>
-      </div>
     </div>
   </footer>
+
+  <!-- Owner Verification Modal (Hidden; triggered only via Ctrl+Shift+E or ?edit=1) -->
+  <div id="owner-auth-modal" class="modal-backdrop hidden no-print" role="dialog" aria-modal="true" aria-labelledby="owner-auth-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="owner-auth-title">Owner Verification</h2>
+        <button id="close-auth-modal" class="icon-btn" aria-label="Close">×</button>
+      </div>
+      <p class="modal-desc">
+        Enter your GitHub Personal Access Token (with Contents Read &amp; Write on <code>aayushchoraria11-ux/investment-journal</code>) to unlock Owner Edit Mode. Saved only in your browser.
+      </p>
+      <form id="owner-auth-form" class="modal-form">
+        <label>
+          <span>GitHub Personal Access Token</span>
+          <input type="password" id="auth-gh-token" placeholder="github_pat_..." required />
+        </label>
+        <div class="modal-actions">
+          <button type="button" id="cancel-auth-modal" class="btn">Cancel</button>
+          <button type="submit" id="btn-verify-owner" class="btn btn-primary">Verify &amp; Unlock</button>
+        </div>
+      </form>
+      <div id="auth-status" class="publish-status hidden"></div>
+    </div>
+  </div>
 
   <!-- GitHub 1-Click Publish Modal -->
   <div id="publish-modal" class="modal-backdrop hidden no-print" role="dialog" aria-modal="true" aria-labelledby="publish-modal-title">
@@ -87,7 +108,7 @@
       <form id="publish-form" class="modal-form">
         <label>
           <span>GitHub Repository (owner/repo)</span>
-          <input type="text" id="gh-repo" placeholder="e.g. yourusername/investment-journal" required />
+          <input type="text" id="gh-repo" value="aayushchoraria11-ux/investment-journal" placeholder="aayushchoraria11-ux/investment-journal" required />
         </label>
         <label>
           <span>Branch</span>

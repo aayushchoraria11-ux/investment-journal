@@ -1437,12 +1437,31 @@ function downloadJsonBackup() {
   toast('Downloaded site-data.json');
 }
 
-// === GITHUB 1-CLICK LIVE PUBLISH ===
+const OWNER_REPO = 'aayushchoraria11-ux/investment-journal';
+
+// === GITHUB 1-CLICK LIVE PUBLISH & OWNER VERIFICATION ===
+async function verifyGitHubOwnerToken(token) {
+  if (!token) return false;
+  try {
+    const res = await fetch(`https://api.github.com/repos/${OWNER_REPO}`, {
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Accept: 'application/vnd.github+json'
+      }
+    });
+    if (!res.ok) return false;
+    const data = await res.json();
+    return Boolean(data && data.permissions && (data.permissions.push || data.permissions.admin || data.permissions.maintain));
+  } catch {
+    return false;
+  }
+}
+
 function openPublishModal() {
   const modal = document.getElementById('publish-modal');
   const savedCfg = JSON.parse(localStorage.getItem(GH_CONFIG_KEY) || '{}');
-  if (savedCfg.repo) document.getElementById('gh-repo').value = savedCfg.repo;
-  if (savedCfg.branch) document.getElementById('gh-branch').value = savedCfg.branch;
+  document.getElementById('gh-repo').value = savedCfg.repo || OWNER_REPO;
+  document.getElementById('gh-branch').value = savedCfg.branch || 'main';
   if (savedCfg.token) document.getElementById('gh-token').value = savedCfg.token;
   document.getElementById('publish-status').classList.add('hidden');
   modal.classList.remove('hidden');
@@ -1505,22 +1524,90 @@ function bindGlobalEvents() {
   window.addEventListener('hashchange', handleRoute);
   document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
 
-  const toggleOwner = () => {
-    isEditMode = !isEditMode;
-    updateEditRibbonControls();
-    renderCurrentView();
-    toast(isEditMode ? 'Owner Edit Mode enabled.' : 'Exited Edit Mode.');
+  const openAuthModal = (msg = '') => {
+    const modal = document.getElementById('owner-auth-modal');
+    const st = document.getElementById('auth-status');
+    const inp = document.getElementById('auth-gh-token');
+    const savedCfg = JSON.parse(localStorage.getItem(GH_CONFIG_KEY) || '{}');
+    inp.value = savedCfg.token || '';
+    if (msg) {
+      st.textContent = msg;
+      st.classList.remove('hidden');
+    } else {
+      st.classList.add('hidden');
+    }
+    modal.classList.remove('hidden');
+    setTimeout(() => inp.focus(), 50);
   };
 
-  document.getElementById('owner-unlock-btn').addEventListener('click', toggleOwner);
-  document.getElementById('btn-exit-edit').addEventListener('click', toggleOwner);
+  const closeAuthModal = () => {
+    document.getElementById('owner-auth-modal').classList.add('hidden');
+  };
+
+  const requestOwnerToggle = async () => {
+    if (isEditMode) {
+      isEditMode = false;
+      updateEditRibbonControls();
+      renderCurrentView();
+      toast('Exited Edit Mode.');
+      return;
+    }
+    const savedCfg = JSON.parse(localStorage.getItem(GH_CONFIG_KEY) || '{}');
+    if (savedCfg.token) {
+      toast('Verifying owner access...');
+      const ok = await verifyGitHubOwnerToken(savedCfg.token);
+      if (ok) {
+        isEditMode = true;
+        updateEditRibbonControls();
+        renderCurrentView();
+        toast('Owner Edit Mode enabled.');
+        return;
+      }
+      openAuthModal('Saved token could not be verified. Please enter a valid GitHub PAT.');
+      return;
+    }
+    openAuthModal();
+  };
+
+  document.getElementById('close-auth-modal').addEventListener('click', closeAuthModal);
+  document.getElementById('cancel-auth-modal').addEventListener('click', closeAuthModal);
+  document.getElementById('owner-auth-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const token = document.getElementById('auth-gh-token').value.trim();
+    const st = document.getElementById('auth-status');
+    st.classList.remove('hidden');
+    st.textContent = 'Verifying repository write access with GitHub...';
+    const ok = await verifyGitHubOwnerToken(token);
+    if (!ok) {
+      st.textContent = 'Access denied. Token must have write permission on aayushchoraria11-ux/investment-journal.';
+      return;
+    }
+    const savedCfg = JSON.parse(localStorage.getItem(GH_CONFIG_KEY) || '{}');
+    localStorage.setItem(GH_CONFIG_KEY, JSON.stringify({
+      repo: savedCfg.repo || OWNER_REPO,
+      branch: savedCfg.branch || 'main',
+      token
+    }));
+    closeAuthModal();
+    isEditMode = true;
+    updateEditRibbonControls();
+    renderCurrentView();
+    toast('Owner verified. Edit Mode enabled.');
+  });
+
+  document.getElementById('btn-exit-edit').addEventListener('click', requestOwnerToggle);
 
   document.addEventListener('keydown', e => {
     if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'e') {
       e.preventDefault();
-      toggleOwner();
+      requestOwnerToggle();
     }
   });
+
+  // Support secret bookmark ?edit=1 (still requires verified GitHub PAT)
+  if (new URLSearchParams(window.location.search).get('edit') === '1') {
+    requestOwnerToggle();
+  }
 
   document.getElementById('btn-add-box').addEventListener('click', addBoxToActiveSheet);
   document.getElementById('btn-add-row').addEventListener('click', addRowToActiveTable);
