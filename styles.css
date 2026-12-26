@@ -493,6 +493,29 @@ a:hover {
   border: 1px solid var(--border);
 }
 
+.risk-disclosure-box {
+  padding: 11px 14px;
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--danger-bg) 55%, var(--surface-alt));
+  border: 1px solid color-mix(in srgb, var(--danger) 25%, var(--border));
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.risk-disclosure-box strong, .risk-disclosure-box b {
+  color: var(--text);
+}
+
+.risk-disclosure-box ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+.risk-disclosure-box li {
+  margin-bottom: 4px;
+}
+
 .portal-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
