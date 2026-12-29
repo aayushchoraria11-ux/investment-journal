@@ -16,8 +16,8 @@
       "sector": "Financial Services",
       "status": "Open",
       "entryPrice": 3340.0,
-      "currentOrExitPrice": 4222.5,
-      "returnPct": 26.42,
+      "currentOrExitPrice": 4232.7,
+      "returnPct": 26.73,
       "peLabel": "TTM P/E vs NSE",
       "peSummary": "57.1x (NSE 59.2x)",
       "asOf": "Dec 2026",
@@ -121,7 +121,7 @@
       "setupTag": "GARP / Catalyst",
       "exitDate": null,
       "entryDate": "08 Oct 2026",
-      "priceUpdated": "28 Dec 2026"
+      "priceUpdated": "29 Dec 2026"
     },
     {
       "slug": "sedemac",
@@ -130,8 +130,8 @@
       "sector": "Auto Ancillary",
       "status": "Open",
       "entryPrice": 3085.0,
-      "currentOrExitPrice": 3568.5,
-      "returnPct": 15.67,
+      "currentOrExitPrice": 3817.6,
+      "returnPct": 23.75,
       "peLabel": "TTM P/E vs Auto Tech",
       "peSummary": "120.0x (Sona BLW 78.0x)",
       "asOf": "Dec 2026",
@@ -231,7 +231,7 @@
       "setupTag": "Post IPO Momentum",
       "exitDate": null,
       "entryDate": "09 Sep 2026",
-      "priceUpdated": "28 Dec 2026"
+      "priceUpdated": "29 Dec 2026"
     },
     {
       "slug": "mcx",
@@ -240,8 +240,8 @@
       "sector": "Financial Services",
       "status": "Open",
       "entryPrice": 3333.33,
-      "currentOrExitPrice": 3827.8,
-      "returnPct": 14.83,
+      "currentOrExitPrice": 3869.0,
+      "returnPct": 16.07,
       "peLabel": "TTM P/E vs Exchanges",
       "peSummary": "57.6x (NSE 59.2x)",
       "asOf": "Dec 2026",
@@ -341,7 +341,7 @@
       "setupTag": "GARP / Catalyst",
       "exitDate": null,
       "entryDate": "04 Nov 2026",
-      "priceUpdated": "28 Dec 2026"
+      "priceUpdated": "29 Dec 2026"
     },
     {
       "slug": "acutaas-tranche-1",
@@ -366,8 +366,8 @@
       "sector": "Fertilizers",
       "status": "Open",
       "entryPrice": 212.0,
-      "currentOrExitPrice": 250.36,
-      "returnPct": 18.09,
+      "currentOrExitPrice": 258.48,
+      "returnPct": 21.92,
       "peLabel": "TTM P/E vs Peers",
       "peSummary": "31.4x (MBAPL 43.8x)",
       "asOf": "Dec 2026",
@@ -467,7 +467,7 @@
       "setupTag": "GARP / Catalyst",
       "exitDate": null,
       "entryDate": "19 Oct 2026",
-      "priceUpdated": "28 Dec 2026"
+      "priceUpdated": "29 Dec 2026"
     },
     {
       "slug": "wockpharma",
@@ -476,8 +476,8 @@
       "sector": "Healthcare",
       "status": "Open",
       "entryPrice": 1994.33,
-      "currentOrExitPrice": 2273.0,
-      "returnPct": 13.97,
+      "currentOrExitPrice": 2237.0,
+      "returnPct": 12.17,
       "peLabel": "TTM P/E vs Pharma",
       "peSummary": "90.1x (Glenmark 48.5x)",
       "asOf": "Dec 2026",
@@ -577,7 +577,7 @@
       "setupTag": "Special Situation",
       "exitDate": null,
       "entryDate": "31 Aug 2026",
-      "priceUpdated": "28 Dec 2026"
+      "priceUpdated": "29 Dec 2026"
     },
     {
       "slug": "hdfcbank",
@@ -586,8 +586,8 @@
       "sector": "Financial Services",
       "status": "Open",
       "entryPrice": 794.13,
-      "currentOrExitPrice": 857.55,
-      "returnPct": 7.99,
+      "currentOrExitPrice": 850.75,
+      "returnPct": 7.13,
       "peLabel": "P/B & P/E vs ICICI",
       "peSummary": "2.6x P/B | 19.0x P/E",
       "asOf": "Dec 2026",
@@ -687,7 +687,7 @@
       "setupTag": "Defensive Anchor",
       "exitDate": null,
       "entryDate": "13 Apr 2026",
-      "priceUpdated": "28 Dec 2026"
+      "priceUpdated": "29 Dec 2026"
     },
     {
       "slug": "acutaas",
@@ -696,8 +696,8 @@
       "sector": "Healthcare",
       "status": "Open",
       "entryPrice": 4150.0,
-      "currentOrExitPrice": 4490.2,
-      "returnPct": 8.2,
+      "currentOrExitPrice": 4468.3,
+      "returnPct": 7.67,
       "peLabel": "TTM P/E vs CDMO",
       "peSummary": "81.5x (Divi's 99.0x)",
       "asOf": "Dec 2026",
@@ -797,7 +797,7 @@
       "setupTag": "GARP / Re-entry",
       "exitDate": null,
       "entryDate": "04 Dec 2026",
-      "priceUpdated": "28 Dec 2026"
+      "priceUpdated": "29 Dec 2026"
     },
     {
       "slug": "pinelabs",
@@ -806,8 +806,8 @@
       "sector": "Financial Services",
       "status": "Open",
       "entryPrice": 160.0,
-      "currentOrExitPrice": 154.53,
-      "returnPct": -3.42,
+      "currentOrExitPrice": 155.84,
+      "returnPct": -2.6,
       "peLabel": "TTM P/E vs Fintech",
       "peSummary": "113.0x (Paytm 121.5x)",
       "asOf": "Dec 2026",
@@ -907,7 +907,7 @@
       "setupTag": "Post IPO Turnaround",
       "exitDate": null,
       "entryDate": "03 Sep 2026",
-      "priceUpdated": "28 Dec 2026"
+      "priceUpdated": "29 Dec 2026"
     },
     {
       "slug": "mbapl",
@@ -916,8 +916,8 @@
       "sector": "Fertilizers",
       "status": "Open",
       "entryPrice": 195.0,
-      "currentOrExitPrice": 194.21,
-      "returnPct": -0.41,
+      "currentOrExitPrice": 198.29,
+      "returnPct": 1.69,
       "peLabel": "TTM P/E vs Peers",
       "peSummary": "43.8x (Krishana 31.4x)",
       "asOf": "Dec 2026",
@@ -1017,7 +1017,7 @@
       "setupTag": "GARP / Catalyst",
       "exitDate": null,
       "entryDate": "01 Dec 2026",
-      "priceUpdated": "28 Dec 2026"
+      "priceUpdated": "29 Dec 2026"
     },
     {
       "slug": "ltfoods",
@@ -1026,8 +1026,8 @@
       "sector": "FMCG",
       "status": "Open",
       "entryPrice": 421.0,
-      "currentOrExitPrice": 411.35,
-      "returnPct": -2.29,
+      "currentOrExitPrice": 410.95,
+      "returnPct": -2.39,
       "peLabel": "TTM P/E vs Peers",
       "peSummary": "21.9x (KRBL 10.5x)",
       "asOf": "Dec 2026",
@@ -1127,7 +1127,7 @@
       "setupTag": "Defensive Anchor",
       "exitDate": null,
       "entryDate": "22 Sep 2026",
-      "priceUpdated": "28 Dec 2026"
+      "priceUpdated": "29 Dec 2026"
     },
     {
       "slug": "lumino",
@@ -1136,8 +1136,8 @@
       "sector": "Engineering & Capital Goods",
       "status": "Open",
       "entryPrice": 91.93,
-      "currentOrExitPrice": 82.87,
-      "returnPct": -9.86,
+      "currentOrExitPrice": 81.95,
+      "returnPct": -10.86,
       "sheetReady": true,
       "weightPct": 9.31,
       "setupTag": "Post IPO Pullback",
@@ -1237,7 +1237,7 @@
           "html": "<p><strong>Risk Review (Capital Preservation):</strong> Under active review after correcting below entry cost (₹91.93). Reassess for exit if the stock breaks below its ₹82 IPO issue price alongside another weak quarterly billing print, or if revenue growth stays below 10% YoY with stretching state utility receivables.</p>"
         }
       ],
-      "priceUpdated": "28 Dec 2026"
+      "priceUpdated": "29 Dec 2026"
     }
   ],
   "ipos": [
@@ -1245,7 +1245,7 @@
       "slug": "oravel-stays",
       "company": "Oravel Stays (OYO)",
       "allotted": true,
-      "range52w": "₹16.25 - ₹19.18",
+      "range52w": "₹15.85 - ₹17.28",
       "ipoPrice": 13,
       "exitPrice": 14.84,
       "profitPct": 14.15,
@@ -1362,18 +1362,18 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>1.71x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>1.58x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>2.88x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>1.89x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹3,350 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Debt Repay</td><td class=\"num\"><b>₹2,512.5 Cr (75%)</b></td></tr><tr><td>Gen. Corp</td><td class=\"num\">₹837.5 Cr (25%)</td></tr><tr><td>OFS</td><td class=\"num\">₹0 (0%)</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>1,153 sh (₹15k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 16.84,
+      "cmp": 16.11,
       "exitStatus": "Exited",
       "nseTicker": "PRISMOYO",
       "bseCode": "545069",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "ujin-pharma",
       "company": "Ujin Pharma",
       "allotted": true,
-      "range52w": "₹163.01 - ₹171.85",
+      "range52w": "₹163.55 - ₹172.70",
       "ipoPrice": 153,
       "exitPrice": 166.43,
       "profitPct": 8.78,
@@ -1490,12 +1490,12 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>14.38x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>16.35x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>4.15x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>9.69x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹293 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Altra Subs.</td><td class=\"num\"><b>₹83.4 Cr (28%)</b></td></tr><tr><td>Debt Repay</td><td class=\"num\">₹32.0 Cr (11%)</td></tr><tr><td>Gen. Corp</td><td class=\"num\">₹66.2 Cr (23%)</td></tr><tr><td>OFS</td><td class=\"num\">₹111.4 Cr (38%)</td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 164.29,
+      "cmp": 170.68,
       "exitStatus": "Exited",
       "nseTicker": "UJINPHARMA",
       "bseCode": "545081",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "arcil",
@@ -1618,19 +1618,19 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>52.65x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>15.69x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>3.39x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>20.10x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹733 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Fresh Issue</td><td class=\"num\">₹0 (0%)</td></tr><tr><td>OFS</td><td class=\"num\"><b>₹733.0 Cr (100%)</b></td></tr><tr><td>Mkt Cap</td><td class=\"num\">₹4,516 Cr</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>107 sh (₹14.9k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 118.09,
+      "cmp": 116.69,
       "exitStatus": "Exited",
       "nseTicker": "ARCIL",
       "bseCode": "544921",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "lumino-industries",
       "company": "Lumino Industries",
       "allotted": true,
       "nseTicker": "LUMINO",
-      "range52w": "₹81.85 - ₹122.00",
+      "range52w": "₹81.68 - ₹122.00",
       "ipoPrice": 82,
       "exitPrice": 114,
       "profitPct": 39.02,
@@ -1747,11 +1747,11 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>33.18x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>130.83x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>27.70x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>50.48x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹700 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Debt Repay</td><td class=\"num\"><b>₹337.0 Cr (48%)</b></td></tr><tr><td>Capex</td><td class=\"num\">₹15.0 Cr (2%)</td></tr><tr><td>Gen. Corp</td><td class=\"num\">₹148.0 Cr (21%)</td></tr><tr><td>OFS</td><td class=\"num\">₹200.0 Cr (29%)</td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 82.87,
+      "cmp": 81.95,
       "exitStatus": "Exited",
       "bseCode": "544894",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "karamtara-engineering",
@@ -1879,12 +1879,12 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB (ex-Anc)</td><td class=\"num\"><b>168.19x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>51.17x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>13.98x</b></td></tr><tr><td><b>Total (ex-Anc)</b></td><td class=\"num\"><b>66.01x</b></td></tr><tr><td class=\"muted\">Incl. Anchor</td><td class=\"num muted\">46.21x</td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹875 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Debt Repay</td><td class=\"num\"><b>₹600 Cr (69%)</b></td></tr><tr><td>Gen. Corp</td><td class=\"num\">₹75 Cr (9%)</td></tr><tr><td>OFS</td><td class=\"num\">₹200 Cr (23%)</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>59 sh (₹15k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 353.25,
+      "cmp": 361.0,
       "exitStatus": "Partial Exit",
       "bseCode": "544917",
       "blendedNote": "1 lot exited at ₹413, 1 lot held",
       "applyBucket": "Fundamental Hold",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "sbi-funds-management",
@@ -1893,7 +1893,7 @@
       "range52w": "₹433.65 - ₹624.95",
       "ipoPrice": 574,
       "exitPrice": null,
-      "profitPct": -13.42,
+      "profitPct": -13.22,
       "gmp": 65,
       "listingDate": "21 Jul 2026",
       "reportDate": "Jul 2026",
@@ -2007,12 +2007,12 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>140.11x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>22.51x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>3.76x</b></td></tr><tr><td>Shareholder</td><td class=\"num\">9.52x</td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>41.65x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹9,813 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Fresh Issue</td><td class=\"num\">₹0 (0%)</td></tr><tr><td>OFS</td><td class=\"num\"><b>₹9,812.9 Cr (100%)</b></td></tr><tr><td>Mkt Cap</td><td class=\"num\">₹1.15L Cr</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>26 sh (₹14.9k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 496.95,
+      "cmp": 498.1,
       "exitStatus": "Holding",
       "nseTicker": "SBIFUNDS",
       "bseCode": "544829",
       "applyBucket": "Fundamental Hold",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "lalithaa-jewellery-mart",
@@ -2135,21 +2135,21 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>153.80x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>78.17x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>12.51x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>66.63x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹1,700 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Fresh (10 Stores + WC)</td><td class=\"num\"><b>₹1,200.2 Cr (71%)</b></td></tr><tr><td>OFS</td><td class=\"num\">₹499.8 Cr (29%)</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>74 sh (₹14.9k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 279.1,
+      "cmp": 273.95,
       "exitStatus": "Exited",
       "nseTicker": "LALITHAA",
       "bseCode": "544879",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "ss-retail",
       "company": "SS Retail",
       "allotted": true,
-      "range52w": "₹585.00 - ₹888.00",
+      "range52w": "₹600.00 - ₹609.95",
       "ipoPrice": 424,
       "exitPrice": null,
-      "profitPct": 42.83,
+      "profitPct": 43.47,
       "gmp": 160,
       "listingDate": "23 Sep 2026",
       "reportDate": "Sep 2026",
@@ -2263,18 +2263,18 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>203.61x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>143.23x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>35.81x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>107.41x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹500 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>New Stores &amp; WC</td><td class=\"num\"><b>₹360.0 Cr (72%)</b></td></tr><tr><td>OFS</td><td class=\"num\">₹140.0 Cr (28%)</td></tr><tr><td>Mkt Cap</td><td class=\"num\">₹3,153 Cr</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>35 sh (₹14.8k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 605.6,
+      "cmp": 608.3,
       "exitStatus": "Holding",
       "nseTicker": "SSRETAIL",
       "bseCode": "544934",
       "applyBucket": "Fundamental Hold",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "encube-ethicals",
       "company": "Encube Ethicals",
       "allotted": true,
-      "range52w": "₹1,061.00 - ₹1,133.00",
+      "range52w": "₹1,077.00 - ₹1,118.70",
       "ipoPrice": 657,
       "exitPrice": 933,
       "profitPct": 42.01,
@@ -2391,12 +2391,12 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>237.84x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>65.97x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>8.27x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>60.49x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹2,830 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Fresh Issue</td><td class=\"num\">₹0 (0%)</td></tr><tr><td>OFS</td><td class=\"num\"><b>₹2,830 Cr (100%)</b></td></tr><tr><td>H1 FY27 PAT</td><td class=\"num\">₹280.3 Cr</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>22 sh (₹14.5k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 1096.0,
+      "cmp": 1085.05,
       "exitStatus": "Exited",
       "nseTicker": "ENCUBE",
       "bseCode": "545047",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "jio-platforms",
@@ -2519,19 +2519,19 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>70.55x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>14.00x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>2.72x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>22.19x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹30,188 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Jio Debt Repay</td><td class=\"num\"><b>₹27,500 Cr (91%)</b></td></tr><tr><td>Gen. Corp</td><td class=\"num\">₹2,688 Cr (9%)</td></tr><tr><td>OFS</td><td class=\"num\">₹0 (0%)</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>12 sh (₹13.4k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 1375.8,
+      "cmp": 1371.9,
       "exitStatus": "Partial Exit",
       "nseTicker": "JPL",
       "bseCode": "545004",
       "blendedNote": "1 sNII lot exited at ₹1,392.5 avg, 1 sNII lot held",
       "applyBucket": "Fundamental Hold",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "incred",
       "company": "InCred Holdings",
       "allotted": true,
-      "range52w": "₹144.02 - ₹150.60",
+      "range52w": "₹141.00 - ₹153.00",
       "ipoPrice": 130,
       "exitPrice": 136,
       "profitPct": 7.29,
@@ -2648,13 +2648,13 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>12.86x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>1.82x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>0.91x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>4.50x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹1,494 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>IFSL Tier-I Cap</td><td class=\"num\"><b>₹750.4 Cr (50%)</b></td></tr><tr><td>OFS</td><td class=\"num\">₹743.7 Cr (50%)</td></tr><tr><td>Mkt Cap</td><td class=\"num\">₹9,474 Cr</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>115 sh (₹15.0k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 146.69,
+      "cmp": 143.15,
       "exitStatus": "Partial Exit",
       "nseTicker": "INCRDFIN",
       "bseCode": "545063",
       "blendedNote": "75 shares exited at ₹136, 40 shares held",
       "applyBucket": "Fundamental Hold",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "hero-motors",
@@ -2777,17 +2777,17 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>Anchor Book</td><td class=\"num\">₹300 Cr</td></tr><tr><td><b>Total Sub.</b></td><td class=\"num\"><b>4.90x</b></td></tr><tr><td>Lot Size</td><td class=\"num\">178 sh</td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹1,000 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>UP Capex</td><td class=\"num\"><b>₹200 Cr (20%)</b></td></tr><tr><td>Debt Repay</td><td class=\"num\">₹190 Cr (19%)</td></tr><tr><td>Gen. Corp / M&amp;A</td><td class=\"num\">₹210 Cr (21%)</td></tr><tr><td>OFS</td><td class=\"num\">₹400 Cr (40%)</td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 99.38,
+      "cmp": 97.26,
       "nseTicker": "HEROMOTORS",
       "bseCode": "544936",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "silverton-industries",
       "company": "Silverton Industries",
       "allotted": false,
-      "range52w": "₹70.00 - ₹72.50",
+      "range52w": "₹68.00 - ₹70.00",
       "ipoPrice": 72,
       "exitPrice": null,
       "profitPct": null,
@@ -2860,11 +2860,11 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>3.23x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>16.75x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>6.30x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>7.66x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹425 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Power/CBG &amp; Debt</td><td class=\"num\"><b>₹255.8 Cr (60%)</b></td></tr><tr><td>OFS</td><td class=\"num\">₹169.2 Cr (40%)</td></tr><tr><td>Lot Size</td><td class=\"num\">208 sh (₹15.0k)</td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 70.02,
+      "cmp": 68.71,
       "nseTicker": "SILLVERTON",
       "bseCode": "545078",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "hexagon-nutrition",
@@ -2980,11 +2980,11 @@
           "html": "<div class=\"sub-grid-2\"><table class=\"mini-table tabular\"><tbody><tr><td>Issue Size</td><td class=\"num\"><b>₹138.9 Cr (100% OFS)</b></td></tr><tr><td>Price Band</td><td class=\"num\">₹42 to ₹45</td></tr></tbody></table><table class=\"mini-table tabular\"><tbody><tr><td>Lot Size</td><td class=\"num\"><b>333 sh (₹15.0k)</b></td></tr><tr><td>Debt / Equity</td><td class=\"num\">0.14x - 0.18x</td></tr></tbody></table></div>"
         }
       ],
-      "cmp": 56.28,
+      "cmp": 56.06,
       "nseTicker": "HEXAGON",
       "bseCode": "544785",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "tmc-transformers",
@@ -3086,17 +3086,17 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>1.97x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>5.27x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>5.51x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>3.50x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹550 Cr, 100% Fresh)</div><table class=\"mini-table tabular\"><tbody><tr><td>Halol EHV Plant</td><td class=\"num\"><b>78,000 MVA</b></td></tr><tr><td>Working Cap &amp; GCP</td><td class=\"num\">Balance Fresh</td></tr><tr><td>OFS</td><td class=\"num\">₹0 (0%)</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>23 sh (₹14.8k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 755.5,
+      "cmp": 778.95,
       "nseTicker": "TMCINDIA",
       "bseCode": "545049",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "bombay-coated-special-steels",
       "company": "Bombay Coated & Special Steels",
       "allotted": false,
-      "range52w": "₹76.00 - ₹95.55",
+      "range52w": "₹80.29 - ₹81.90",
       "ipoPrice": 82,
       "exitPrice": null,
       "profitPct": null,
@@ -3206,17 +3206,17 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>35.50x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>158.32x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>33.73x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>60.77x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹183.1 Cr, 100% Fresh)</div><table class=\"mini-table tabular\"><tbody><tr><td>Debt Repay</td><td class=\"num\"><b>₹125.0 Cr (68%)</b></td></tr><tr><td>Equipment Lease</td><td class=\"num\">₹15.8 Cr (9%)</td></tr><tr><td>Gen. Corp</td><td class=\"num\">₹42.3 Cr (23%)</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>182 sh (₹14.9k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 80.94,
+      "cmp": 80.49,
       "nseTicker": "BCSSL",
       "bseCode": "545018",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "german-green-steel",
       "company": "German Green Steel and Power",
       "allotted": false,
-      "range52w": "₹96.50 - ₹142.81",
+      "range52w": "₹101.50 - ₹104.70",
       "ipoPrice": 139,
       "exitPrice": null,
       "profitPct": null,
@@ -3326,17 +3326,17 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>20.93x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>54.03x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>22.83x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>28.98x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹303.9 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Kutch Capex &amp; Power</td><td class=\"num\"><b>Fresh Issue</b></td></tr><tr><td>Total Fresh + Debt</td><td class=\"num\"><b>₹290.0 Cr (95%)</b></td></tr><tr><td>OFS</td><td class=\"num\">₹13.9 Cr (5%)</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>107 sh (₹14.9k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 104.16,
+      "cmp": 102.58,
       "nseTicker": "GERMAN",
       "bseCode": "544957",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "matangi-rubber",
       "company": "Matangi Rubber",
       "allotted": false,
-      "range52w": "₹144.00 - ₹155.00",
+      "range52w": "₹139.54 - ₹146.00",
       "ipoPrice": 172,
       "exitPrice": null,
       "profitPct": null,
@@ -3409,11 +3409,11 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>166.19x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>527.15x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>115.63x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>152.39x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹125.2 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Debt Repay</td><td class=\"num\"><b>₹45.0 Cr (36%)</b></td></tr><tr><td>Recycling &amp; Tyres</td><td class=\"num\">₹27.5 Cr (22%)</td></tr><tr><td>Gen. Corp</td><td class=\"num\">₹26.6 Cr (21%)</td></tr><tr><td>OFS</td><td class=\"num\">₹26.1 Cr (21%)</td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 145.9,
+      "cmp": 140.13,
       "nseTicker": "MATANGI",
       "bseCode": "545038",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "steamhouse-india",
@@ -3529,17 +3529,17 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>46.19x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>46.60x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>17.78x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>22.45x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹414 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Debt Repay</td><td class=\"num\"><b>₹180.0 Cr (43%)</b></td></tr><tr><td>Dahej / GIDC Capex</td><td class=\"num\">₹173.0 Cr (42%)</td></tr><tr><td>OFS</td><td class=\"num\">₹61.0 Cr (15%)</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>185 sh (₹15.0k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 143.63,
+      "cmp": 149.53,
       "nseTicker": "STEAMHOUSE",
       "bseCode": "544914",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "moneyview",
       "company": "Moneyview",
       "allotted": false,
-      "range52w": "₹42.15 - ₹65.47",
+      "range52w": "₹41.75 - ₹65.47",
       "ipoPrice": 34,
       "exitPrice": null,
       "profitPct": null,
@@ -3642,11 +3642,11 @@
           "takeaway": "<strong>Takeaway:</strong> Profitable digital lender priced cleanly at 21.5x P/E with ₹750 Cr fresh capital fueling loan-book scale."
         }
       ],
-      "cmp": 42.51,
+      "cmp": 44.68,
       "nseTicker": "MONEYVIEW",
       "bseCode": "544953",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "ardee-industries",
@@ -3762,17 +3762,17 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>202.26x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>266.75x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>47.77x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>97.18x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹425.9 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>WC &amp; Debt Repay</td><td class=\"num\"><b>₹320.0 Cr (75%)</b></td></tr><tr><td>OFS</td><td class=\"num\">₹105.9 Cr (25%)</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>281 sh (₹14.9k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 34.78,
+      "cmp": 34.85,
       "nseTicker": "ARDEE",
       "bseCode": "544860",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "monomark-engineering",
       "company": "Monomark Engineering (India)",
       "allotted": false,
-      "range52w": "₹96.02 - ₹99.50",
+      "range52w": "₹96.02 - ₹100.40",
       "ipoPrice": 65,
       "exitPrice": null,
       "profitPct": null,
@@ -3882,11 +3882,11 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>133.27x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>270.71x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>87.35x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>139.82x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹175.5 Cr, 100% Fresh)</div><table class=\"mini-table tabular\"><tbody><tr><td>Working Capital</td><td class=\"num\"><b>₹120.0 Cr (68%)</b></td></tr><tr><td>Gen. Corp</td><td class=\"num\">₹55.5 Cr (32%)</td></tr><tr><td>Mkt Cap</td><td class=\"num\">₹624.3 Cr</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>225 sh (₹14.6k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 97.57,
+      "cmp": 98.56,
       "nseTicker": "MONOMARK",
       "bseCode": "545045",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "shah-investors-home",
@@ -4002,11 +4002,11 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>28.05x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>95.54x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>19.26x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>37.81x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹90.2 Cr, 100% Fresh)</div><table class=\"mini-table tabular\"><tbody><tr><td>WC &amp; MTF Funding</td><td class=\"num\"><b>Primary Use</b></td></tr><tr><td>OFS</td><td class=\"num\">₹0 (0%)</td></tr><tr><td>Mkt Cap</td><td class=\"num\">₹353.3 Cr</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>85 sh (₹14.2k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 134.02,
+      "cmp": 137.0,
       "nseTicker": "SHAHINVEST",
       "bseCode": "544963",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "milky-mist-dairy",
@@ -4126,13 +4126,13 @@
       "nseTicker": "MILKYMIST",
       "bseCode": "544868",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "mehta-hitech",
       "company": "Mehta Hitech Industries",
       "allotted": false,
-      "range52w": "₹235.90 - ₹256.90",
+      "range52w": "₹230.00 - ₹245.00",
       "ipoPrice": 240,
       "exitPrice": null,
       "profitPct": null,
@@ -4242,11 +4242,11 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>65.14x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>227.90x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>35.41x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>83.03x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹153.5 Cr, 100% Fresh)</div><table class=\"mini-table tabular\"><tbody><tr><td>Sanand GIDC Plant</td><td class=\"num\"><b>Primary Capex</b></td></tr><tr><td>Working Capital</td><td class=\"num\">Fresh Issue</td></tr><tr><td>Mkt Cap</td><td class=\"num\">₹577.2 Cr</td></tr><tr><td><b>Lot Size</b></td><td class=\"num\"><b>60 sh (₹14.4k)</b></td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 237.78,
+      "cmp": 239.82,
       "nseTicker": "MEHTAHITEC",
       "bseCode": "545055",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "priority-jewels",
@@ -4355,11 +4355,11 @@
           "takeaway": "<strong>Takeaway:</strong> Clean 100% fresh deleveraging issue (₹75 Cr debt cut) at 14.3x P/E with marquee retail clients."
         }
       ],
-      "cmp": 221.9,
+      "cmp": 219.65,
       "nseTicker": "PRIORITY",
       "bseCode": "544899",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "jindal-supreme",
@@ -4468,11 +4468,11 @@
           "takeaway": "<strong>Takeaway:</strong> Value-priced 16.6x P/E deleveraging play backed by 181x subscription, though top-line volume growth needs to pick up."
         }
       ],
-      "cmp": 141.75,
+      "cmp": 141.19,
       "nseTicker": "JSIPL",
       "bseCode": "544935",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "skyways-air-services",
@@ -4581,11 +4581,11 @@
           "takeaway": "<strong>Takeaway:</strong> Fast-scaling freight forwarder with ₹217 Cr debt paydown, though 2.2% PAT margins make 38.8x post-IPO P/E sensitive to freight-rate cycles."
         }
       ],
-      "cmp": 109.56,
+      "cmp": 123.87,
       "nseTicker": "SKYWAYS",
       "bseCode": "544890",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "shiprocket",
@@ -4680,11 +4680,11 @@
           "takeaway": "<strong>Takeaway:</strong> Category leader in D2C enablement priced at 3.5x sales with losses down 87% since FY24; turning PAT-positive is the key post-listing catalyst."
         }
       ],
-      "cmp": 113.13,
+      "cmp": 112.57,
       "nseTicker": "SHIPROCKET",
       "bseCode": "544871",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "lcc-projects",
@@ -4793,11 +4793,11 @@
           "takeaway": "<strong>Takeaway:</strong> Strong margin expansion (9.9% to 14.3% EBITDA), 32% RoE and low 13.9x P/E made LCC one of the best value-growth EPC IPOs."
         }
       ],
-      "cmp": 118.74,
+      "cmp": 118.49,
       "nseTicker": "LCCPROJECT",
       "bseCode": "544918",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "glass-wall-systems",
@@ -4906,11 +4906,11 @@
           "takeaway": "<strong>Takeaway:</strong> Nearly debt-free niche facade leader delivering 23% EBITDA margins and 32% RoE at a reasonable 18.4x P/E."
         }
       ],
-      "cmp": 235.0,
+      "cmp": 228.1,
       "nseTicker": "GLASSWALL",
       "bseCode": "544913",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "hy-tech-engineers",
@@ -5019,11 +5019,11 @@
           "takeaway": "<strong>Takeaway:</strong> High-margin hydraulic precision play (22% EBITDA, 24.4% RoCE) priced sensibly at 19.6x P/E, sparking 247x oversubscription."
         }
       ],
-      "cmp": 78.52,
+      "cmp": 79.28,
       "nseTicker": "HTEL",
       "bseCode": "544891",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "technocraft-ventures",
@@ -5132,17 +5132,17 @@
           "takeaway": "<strong>Takeaway:</strong> High-RoCE (27.7%) water-infra EPC compounder expanding PAT margins steadily from 8.5% to 12.5%."
         }
       ],
-      "cmp": 502.2,
+      "cmp": 494.1,
       "nseTicker": "TECHNOCRAF",
       "bseCode": "544864",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "a-one-steels",
       "company": "A-One Steels India",
       "allotted": false,
-      "range52w": "₹349.85 - ₹582.70",
+      "range52w": "₹458.50 - ₹502.70",
       "ipoPrice": 405,
       "exitPrice": null,
       "profitPct": null,
@@ -5245,17 +5245,17 @@
           "takeaway": "<strong>Takeaway:</strong> Large ₹4,200 Cr scale + ₹250 Cr debt cut, but FY25's profit dip shows how sensitive margins are to regional steel cycles."
         }
       ],
-      "cmp": 454.0,
+      "cmp": 482.15,
       "nseTicker": "AONESTEELS",
       "bseCode": "544952",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "atomberg-technologies",
       "company": "Atomberg Technologies",
       "allotted": false,
-      "range52w": "₹170.00 - ₹181.80",
+      "range52w": "₹170.20 - ₹184.49",
       "ipoPrice": 127,
       "exitPrice": null,
       "profitPct": null,
@@ -5344,11 +5344,11 @@
           "takeaway": "<strong>Takeaway:</strong> Strong BLDC brand at 5.4x sales with 143x QIB backing, but turning EBITDA-positive against Havells/Crompton competition is the key trigger."
         }
       ],
-      "cmp": 179.9,
+      "cmp": 172.22,
       "nseTicker": "ATOMBERG",
       "bseCode": "545070",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "pranav-constructions",
@@ -5427,11 +5427,11 @@
           "html": "<div class=\"sub-grid-2\"><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Subscription</div><table class=\"mini-table tabular\"><tbody><tr><td>QIB</td><td class=\"num\"><b>263.0x</b></td></tr><tr><td>NII / HNI</td><td class=\"num\"><b>212.0x</b></td></tr><tr><td>Retail</td><td class=\"num\"><b>44.0x</b></td></tr><tr><td><b>Total</b></td><td class=\"num\"><b>124.0x</b></td></tr></tbody></table></div><div><div style=\"font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px;\">Objects (₹351 Cr)</div><table class=\"mini-table tabular\"><tbody><tr><td>Redev / FSI</td><td class=\"num\"><b>₹145.7 Cr (42%)</b></td></tr><tr><td>Debt Repay</td><td class=\"num\">₹91.5 Cr (26%)</td></tr><tr><td>New Proj/GCP</td><td class=\"num\">₹78.4 Cr (22%)</td></tr><tr><td>OFS</td><td class=\"num\">₹35.4 Cr (10%)</td></tr></tbody></table></div></div>"
         }
       ],
-      "cmp": 82.99,
+      "cmp": 81.38,
       "nseTicker": "PRANAV",
       "bseCode": "544909",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "srit-india",
@@ -5540,17 +5540,17 @@
           "takeaway": "<strong>Takeaway:</strong> 100% fresh IT/e-governance compounder priced at 13.7x vs 18.3x peers, explaining 125x total subscription."
         }
       ],
-      "cmp": 99.68,
+      "cmp": 99.14,
       "nseTicker": "SRIT",
       "bseCode": "544965",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "cmr-green-technologies",
       "company": "CMR Green Technologies",
       "allotted": false,
-      "range52w": "₹183.99 - ₹268.96",
+      "range52w": "₹181.62 - ₹268.96",
       "ipoPrice": 192,
       "exitPrice": null,
       "profitPct": null,
@@ -5639,11 +5639,11 @@
           "takeaway": "<strong>Takeaway:</strong> #1 Indian aluminium recycler with sticky auto-OEM molten supply and 270x QIB demand, though 2.5% net margins require tight scrap-spread management."
         }
       ],
-      "cmp": 184.8,
+      "cmp": 182.25,
       "nseTicker": "CMRGREEN",
       "bseCode": "544777",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "bls-polymers",
@@ -5752,17 +5752,17 @@
           "takeaway": "<strong>Takeaway:</strong> Clean 100% fresh Goa XLPE capex play with 28.5% RoNW and 22.7x P/E riding India's power-cable buildout."
         }
       ],
-      "cmp": 268.85,
+      "cmp": 264.0,
       "nseTicker": "BLSPOLY",
       "bseCode": "545011",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "rentomojo",
       "company": "Rentomojo",
       "allotted": false,
-      "range52w": "₹482.45 - ₹661.00",
+      "range52w": "₹482.45 - ₹683.50",
       "ipoPrice": 404,
       "exitPrice": null,
       "profitPct": null,
@@ -5865,11 +5865,11 @@
           "takeaway": "<strong>Takeaway:</strong> High-margin recurring consumer subscription model (42.9% EBITDA, 26.9% PAT) backed by 177x QIB demand."
         }
       ],
-      "cmp": 652.6,
+      "cmp": 678.15,
       "nseTicker": "RENTOMOJO",
       "bseCode": "544915",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "carlsberg-india",
@@ -6062,17 +6062,17 @@
           "takeaway": "<strong>Takeaway:</strong> Pure high-risk / high-reward railway power-electronics bet priced at 23.5x sales; execution of commercial propulsion orders is everything."
         }
       ],
-      "cmp": 696.4,
+      "cmp": 687.25,
       "nseTicker": "MVELECTRO",
       "bseCode": "544851",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "lalbaba-engineering",
       "company": "Lalbaba Engineering",
       "allotted": false,
-      "range52w": "₹547.05 - ₹593.90",
+      "range52w": "₹555.10 - ₹595.80",
       "ipoPrice": 422,
       "exitPrice": null,
       "profitPct": null,
@@ -6175,11 +6175,11 @@
           "takeaway": "<strong>Takeaway:</strong> High-growth seamless tube &amp; railway play with ₹250 Cr debt paydown and Haldia capex, though rich 70x P/E demands clean execution."
         }
       ],
-      "cmp": 586.55,
+      "cmp": 561.2,
       "nseTicker": "LALBABA",
       "bseCode": "545066",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "molbio-diagnostics",
@@ -6288,17 +6288,17 @@
           "takeaway": "<strong>Takeaway:</strong> Unique WHO-endorsed Indian PCR med-tech IP with 31.6% revenue CAGR and 186x QIB backing; diversifying beyond TB tenders is key."
         }
       ],
-      "cmp": 1472.5,
+      "cmp": 1453.8,
       "nseTicker": "MOLBIO",
       "bseCode": "544866",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "orient-cables",
       "company": "Orient Cables (India)",
       "allotted": false,
-      "range52w": "₹326.60 - ₹464.85",
+      "range52w": "₹328.70 - ₹341.40",
       "ipoPrice": 272,
       "exitPrice": null,
       "profitPct": null,
@@ -6401,11 +6401,11 @@
           "takeaway": "<strong>Takeaway:</strong> Strong 33.5% top-line growth and ₹155.5 Cr debt paydown, though 51.6x P/E requires PAT margins to bounce back above 6%."
         }
       ],
-      "cmp": 339.4,
+      "cmp": 329.7,
       "nseTicker": "ORIENTCABL",
       "bseCode": "544960",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "behari-lal-engineering",
@@ -6514,12 +6514,12 @@
           "takeaway": "<strong>Takeaway:</strong> Quality casting/machining business expanding EBITDA margin to 19% and PAT margin to 12.1%, priced sensibly at 18.7x P/E."
         }
       ],
-      "cmp": 378.25,
+      "cmp": 374.5,
       "exitStatus": "Exited",
       "nseTicker": "BLEL",
       "bseCode": "544870",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "kanohar-electricals",
@@ -6609,11 +6609,11 @@
           "takeaway": "<strong>Takeaway:</strong> Standout 70.1% RoCE, 42.1% RoE and 0.10x D/E transformer leader offered cheaper than TMC Transformers (36.3x vs 45.5x)."
         }
       ],
-      "cmp": 930.4,
+      "cmp": 908.4,
       "nseTicker": "KANOHAR",
       "bseCode": "",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "indo-mim",
@@ -6722,11 +6722,11 @@
           "takeaway": "<strong>Takeaway:</strong> Global #1 MIM precision franchise compounding PAT at 38% CAGR with 15% net margins and 204x QIB backing."
         }
       ],
-      "cmp": 1541.2,
+      "cmp": 1524.2,
       "nseTicker": "INDOMIM",
       "bseCode": "544837",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "symbiotec-pharmalab",
@@ -6835,11 +6835,11 @@
           "takeaway": "<strong>Takeaway:</strong> Niche 27.5% EBITDA hormone-API moat with 181x QIB backing, though 56.8x P/E and 91% OFS demand faster post-IPO profit growth."
         }
       ],
-      "cmp": 1761.6,
+      "cmp": 1767.6,
       "nseTicker": "SYMBIOTEC",
       "bseCode": "544889",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "dhoot-transmission",
@@ -6918,11 +6918,11 @@
           "html": "<div class=\"table-wrap\"><table class=\"mini-table tabular\"><tbody><tr><td>Fresh Issue (Debt + 2 Plants)</td><td class=\"num\"><b>₹1,400.3 Cr (46%)</b></td></tr><tr><td>OFS</td><td class=\"num\">₹1,666.6 Cr (54%)</td></tr><tr><td>New Plants</td><td class=\"num\">Jhajjar &amp; Hosur</td></tr><tr><td>Lot Size</td><td class=\"num\"><b>17 sh (₹14.8k)</b></td></tr></tbody></table></div>"
         }
       ],
-      "cmp": 1881.1,
+      "cmp": 1891.1,
       "nseTicker": "DHOOTTRANS",
       "bseCode": "544867",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "augmont-enterprises",
@@ -7017,11 +7017,11 @@
           "takeaway": "<strong>Takeaway:</strong> Ultra-high-RoE (51%) nearly debt-free bullion &amp; digital-gold platform priced at 20.7x P/E, backed by 238x QIB demand."
         }
       ],
-      "cmp": 851.15,
+      "cmp": 853.95,
       "nseTicker": "AUGMONT",
       "bseCode": "544888",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "esds-software",
@@ -7130,11 +7130,11 @@
           "takeaway": "<strong>Takeaway:</strong> Pure-play Indian sovereign-cloud &amp; AI data-center compounder (49.6% EBITDA, 100% fresh capex) backed by 275x QIB demand."
         }
       ],
-      "cmp": 1018.0,
+      "cmp": 1012.4,
       "nseTicker": "ESDS",
       "bseCode": "544898",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     },
     {
       "slug": "tempsens-instruments",
@@ -7243,11 +7243,11 @@
           "takeaway": "<strong>Takeaway:</strong> High-moat thermal sensors &amp; electric heating specialist delivering 15.6% PAT margins and 27% CAGR at 35.4x P/E (303x QIB demand)."
         }
       ],
-      "cmp": 607.1,
+      "cmp": 597.25,
       "nseTicker": "TEMPSENS",
       "bseCode": "544886",
       "applyBucket": "Listing Momentum",
-      "rangeUpdated": "28 Dec 2026"
+      "rangeUpdated": "29 Dec 2026"
     }
   ],
   "notes": [
@@ -7287,5 +7287,5 @@
       "body": "On a 19x P/E core bank like HDFC Bank, short term earnings noise is easy to sit through. On 80x to 120x P/E growth names like Sedemac, Wockhardt or Acutaas, even one weak quarter can trigger sharp P/E contraction.\n\nRather than using mechanical stop losses, I keep high multiple risk manageable through three simple habits:\n\n1. Close Quarterly Review: Reassess on the very first quarter of margin slippage, growth slowdown or guidance cut instead of waiting multiple quarters.\n2. Partial Profit Booking: Book gains when valuations run well ahead of near term earnings (as done on Acutaas Tranche 1 and partial IPO exits).\n3. Balanced Core Holdings: Keep lower multiple compounders like HDFC Bank and LT Foods in the portfolio alongside higher growth bets."
     }
   ],
-  "marketUpdatedAt": "28 Dec 2026 (EOD)"
+  "marketUpdatedAt": "29 Dec 2026 (EOD)"
 }
